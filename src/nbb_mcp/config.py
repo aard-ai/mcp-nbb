@@ -50,10 +50,10 @@ def _env_float(key: str, default: float) -> float:
 
 @dataclass(frozen=True)
 class Settings:
-    api_base_url: str = os.getenv("NBB_API_BASE_URL", "https://nsidisseminate-stat.nbb.be/rest")
+    api_base_url: str = os.getenv("NBB_API_BASE_URL", "https://sdmx.oecd.org/public/rest")
     api_timeout: float = _env_float("NBB_API_TIMEOUT", 30.0)
     user_agent: str = os.getenv("NBB_USER_AGENT", DEFAULT_USER_AGENT)
-    origin: str = os.getenv("NBB_ORIGIN", "https://dataexplorer.nbb.be")
+    origin: str = os.getenv("NBB_ORIGIN", "")
 
     http_cache_enabled: bool = _env_bool("NBB_HTTP_CACHE_ENABLED", True)
     http_cache_path: Path = (

@@ -1,0 +1,1861 @@
+{
+  "agency": "OECD.SDD.TPS",
+  "id": "DSD_CPI_COU_WEIGHTS@DF_CPI_CTRY_WEIGHTS",
+  "version": "1.0",
+  "category": "other",
+  "is_final": true,
+  "names": {
+    "en": "CPI country weights - OECD composition",
+    "fr": "IPC - pondération des pays - composition de l'OCDE",
+    "nl": "CPI country weights - OECD composition",
+    "de": "CPI country weights - OECD composition"
+  },
+  "frequencies_available": [
+    "A",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A10",
+    "A20",
+    "A30",
+    "A_3",
+    "S",
+    "Q",
+    "M",
+    "M2",
+    "M_2",
+    "M_3",
+    "W",
+    "W2",
+    "W3",
+    "W4",
+    "W_2",
+    "W_3",
+    "D",
+    "D_2",
+    "H",
+    "H2",
+    "H3",
+    "B",
+    "N",
+    "I",
+    "OA",
+    "OM",
+    "_O",
+    "_U",
+    "_Z"
+  ],
+  "default_frequency": "D",
+  "time_coverage": {
+    "start": null,
+    "end": null
+  },
+  "dimensions": [
+    {
+      "id": "REF_AREA",
+      "position": 0,
+      "name": "REF_AREA",
+      "codes": [
+        {
+          "id": "AUS",
+          "name": "Australia"
+        },
+        {
+          "id": "AUT",
+          "name": "Austria"
+        },
+        {
+          "id": "BEL",
+          "name": "Belgium"
+        },
+        {
+          "id": "CAN",
+          "name": "Canada"
+        },
+        {
+          "id": "CHL",
+          "name": "Chile"
+        },
+        {
+          "id": "COL",
+          "name": "Colombia"
+        },
+        {
+          "id": "CRI",
+          "name": "Costa Rica"
+        },
+        {
+          "id": "CZE",
+          "name": "Czechia"
+        },
+        {
+          "id": "DNK",
+          "name": "Denmark"
+        },
+        {
+          "id": "EST",
+          "name": "Estonia"
+        },
+        {
+          "id": "FIN",
+          "name": "Finland"
+        },
+        {
+          "id": "FRA",
+          "name": "France"
+        },
+        {
+          "id": "DEU",
+          "name": "Germany"
+        },
+        {
+          "id": "GRC",
+          "name": "Greece"
+        },
+        {
+          "id": "HUN",
+          "name": "Hungary"
+        },
+        {
+          "id": "ISL",
+          "name": "Iceland"
+        },
+        {
+          "id": "IRL",
+          "name": "Ireland"
+        },
+        {
+          "id": "ISR",
+          "name": "Israel"
+        },
+        {
+          "id": "ITA",
+          "name": "Italy"
+        },
+        {
+          "id": "JPN",
+          "name": "Japan"
+        },
+        {
+          "id": "KOR",
+          "name": "Korea"
+        },
+        {
+          "id": "LVA",
+          "name": "Latvia"
+        },
+        {
+          "id": "LTU",
+          "name": "Lithuania"
+        },
+        {
+          "id": "LUX",
+          "name": "Luxembourg"
+        },
+        {
+          "id": "MEX",
+          "name": "Mexico"
+        },
+        {
+          "id": "NLD",
+          "name": "Netherlands"
+        },
+        {
+          "id": "NZL",
+          "name": "New Zealand"
+        },
+        {
+          "id": "NOR",
+          "name": "Norway"
+        },
+        {
+          "id": "POL",
+          "name": "Poland"
+        },
+        {
+          "id": "PRT",
+          "name": "Portugal"
+        },
+        {
+          "id": "SVK",
+          "name": "Slovak Republic"
+        },
+        {
+          "id": "SVN",
+          "name": "Slovenia"
+        },
+        {
+          "id": "ESP",
+          "name": "Spain"
+        },
+        {
+          "id": "SWE",
+          "name": "Sweden"
+        },
+        {
+          "id": "CHE",
+          "name": "Switzerland"
+        },
+        {
+          "id": "TUR",
+          "name": "Türkiye"
+        },
+        {
+          "id": "GBR",
+          "name": "United Kingdom"
+        },
+        {
+          "id": "USA",
+          "name": "United States"
+        },
+        {
+          "id": "G4E",
+          "name": "Major four European countries"
+        },
+        {
+          "id": "E4M",
+          "name": "Major four euro area countries"
+        },
+        {
+          "id": "G7",
+          "name": "G7"
+        },
+        {
+          "id": "G20",
+          "name": "G20"
+        },
+        {
+          "id": "G20XEU",
+          "name": "G20 excl. European Union"
+        },
+        {
+          "id": "G20OECD",
+          "name": "G20 OECD countries"
+        },
+        {
+          "id": "G20XOECD",
+          "name": "G20 non-OECD economies"
+        },
+        {
+          "id": "G20_A",
+          "name": "G20 advanced economies"
+        },
+        {
+          "id": "G20_E",
+          "name": "G20 emerging economies"
+        },
+        {
+          "id": "EA",
+          "name": "Euro area"
+        },
+        {
+          "id": "EA00",
+          "name": "Euro area (evolving composition)"
+        },
+        {
+          "id": "EA11",
+          "name": "Euro area (11 countries)"
+        },
+        {
+          "id": "EA12",
+          "name": "Euro area (12 countries)"
+        },
+        {
+          "id": "EA13",
+          "name": "Euro area (13 countries)"
+        },
+        {
+          "id": "EA15",
+          "name": "Euro area (15 countries)"
+        },
+        {
+          "id": "EA16",
+          "name": "Euro area (16 countries)"
+        },
+        {
+          "id": "EA17",
+          "name": "Euro area (17 countries)"
+        },
+        {
+          "id": "EA18",
+          "name": "Euro area (18 countries)"
+        },
+        {
+          "id": "EA19",
+          "name": "Euro area (19 countries)"
+        },
+        {
+          "id": "EA20",
+          "name": "Euro area (20 countries)"
+        },
+        {
+          "id": "EA_X",
+          "name": "Euro area unspecified"
+        },
+        {
+          "id": "EA00_X",
+          "name": "Euro area (evolving composition) unspecified"
+        },
+        {
+          "id": "EU",
+          "name": "European Union"
+        },
+        {
+          "id": "EU00",
+          "name": "European Union (evolving composition)"
+        },
+        {
+          "id": "EU15",
+          "name": "European Union (15 countries)"
+        },
+        {
+          "id": "EU25",
+          "name": "European Union (25 countries)"
+        },
+        {
+          "id": "EU27",
+          "name": "European Union (27 countries)"
+        },
+        {
+          "id": "EU28",
+          "name": "European Union (28 countries)"
+        },
+        {
+          "id": "EU27_2020",
+          "name": "European Union (27 countries from 01/02/2020)"
+        },
+        {
+          "id": "EU28XEU15",
+          "name": "European Union 28 excluding European Union 15 countries"
+        },
+        {
+          "id": "EU_X",
+          "name": "European Union unspecified"
+        },
+        {
+          "id": "EU00_X",
+          "name": "European Union (evolving composition) unspecified"
+        },
+        {
+          "id": "EUOECD",
+          "name": "European Union countries in OECD"
+        },
+        {
+          "id": "EU13OECD",
+          "name": "European Union (13 countries) in OECD"
+        },
+        {
+          "id": "EU14OECD",
+          "name": "European Union (14 countries) in OECD"
+        },
+        {
+          "id": "EU19OECD",
+          "name": "European Union (19 countries) in OECD"
+        },
+        {
+          "id": "EU20OECD",
+          "name": "European Union (20 countries) in OECD"
+        },
+        {
+          "id": "EU21OECD",
+          "name": "European Union (21 countries) in OECD"
+        },
+        {
+          "id": "EU22OECD",
+          "name": "European Union (22 countries) in OECD"
+        },
+        {
+          "id": "EU22OECD_2020",
+          "name": "European Union (22 countries) in OECD (from 01/02/2020)"
+        },
+        {
+          "id": "EU23OECD",
+          "name": "European Union (23 countries) in OECD"
+        },
+        {
+          "id": "OECD",
+          "name": "OECD"
+        },
+        {
+          "id": "OECD00",
+          "name": "OECD (evolving composition)"
+        },
+        {
+          "id": "OECD26",
+          "name": "OECD (26 countries)"
+        },
+        {
+          "id": "OECD30",
+          "name": "OECD (30 countries)"
+        },
+        {
+          "id": "OECD31",
+          "name": "OECD (31 countries)"
+        },
+        {
+          "id": "OECD34",
+          "name": "OECD (34 countries)"
+        },
+        {
+          "id": "OECD35",
+          "name": "OECD (35 countries)"
+        },
+        {
+          "id": "OECD36",
+          "name": "OECD (36 countries)"
+        },
+        {
+          "id": "OECD37",
+          "name": "OECD (37 countries)"
+        },
+        {
+          "id": "OECD38",
+          "name": "OECD (38 countries)"
+        },
+        {
+          "id": "OECDXEA",
+          "name": "OECD excluding the euro area"
+        },
+        {
+          "id": "OECDXUSAJPNEA17",
+          "name": "OECD countries except USA, JPN and euro area"
+        },
+        {
+          "id": "OECDA",
+          "name": "OECD America"
+        },
+        {
+          "id": "OECDS",
+          "name": "OECD Asia"
+        },
+        {
+          "id": "OECDSO",
+          "name": "OECD Asia Oceania"
+        },
+        {
+          "id": "OECDE",
+          "name": "OECD Europe"
+        },
+        {
+          "id": "OECDXG7",
+          "name": "OECD smaller countries"
+        },
+        {
+          "id": "OECD_X",
+          "name": "OECD unspecified"
+        },
+        {
+          "id": "OECD00_X",
+          "name": "OECD (evolving composition) unspecified"
+        },
+        {
+          "id": "OECD_REP",
+          "name": "OECD average country"
+        },
+        {
+          "id": "WXOECD",
+          "name": "Non-OECD economies"
+        },
+        {
+          "id": "WXOECDXCHN",
+          "name": "Non-OECD economies excluding China"
+        },
+        {
+          "id": "AXOECD",
+          "name": "Non-OECD America"
+        },
+        {
+          "id": "A2XOECD",
+          "name": "Non-OECD Northern America"
+        },
+        {
+          "id": "A5XOECD",
+          "name": "Non-OECD Central America and Caribbean"
+        },
+        {
+          "id": "A7XOECD",
+          "name": "Non-OECD South America"
+        },
+        {
+          "id": "AXOECD_O",
+          "name": "Other non-OECD America"
+        },
+        {
+          "id": "SXOECD",
+          "name": "Non-OECD Asia"
+        },
+        {
+          "id": "S3_OXOECD",
+          "name": "Non-OECD other Western Asia / Near and Middle East countries"
+        },
+        {
+          "id": "S_OXOECD",
+          "name": "Non-OECD other Asia"
+        },
+        {
+          "id": "EXOECD",
+          "name": "Non-OECD Europe"
+        },
+        {
+          "id": "OXOECD",
+          "name": "Non-OECD Oceania"
+        },
+        {
+          "id": "AFG",
+          "name": "Afghanistan"
+        },
+        {
+          "id": "ALA",
+          "name": "Åland"
+        },
+        {
+          "id": "ALB",
+          "name": "Albania"
+        },
+        {
+          "id": "DZA",
+          "name": "Algeria"
+        },
+        {
+          "id": "ASM",
+          "name": "American Samoa"
+        },
+        {
+          "id": "AGO",
+          "name": "Angola"
+        },
+        {
+          "id": "AND",
+          "name": "Andorra"
+        },
+        {
+          "id": "ATA",
+          "name": "Antarctica"
+        },
+        {
+          "id": "AIA",
+          "name": "Anguilla"
+        },
+        {
+          "id": "ATG",
+          "name": "Antigua and Barbuda"
+        },
+        {
+          "id": "ARG",
+          "name": "Argentina"
+        },
+        {
+          "id": "ARM",
+          "name": "Armenia"
+        },
+        {
+          "id": "ABW",
+          "name": "Aruba"
+        },
+        {
+          "id": "AZE",
+          "name": "Azerbaijan"
+        },
+        {
+          "id": "BHS",
+          "name": "Bahamas"
+        },
+        {
+          "id": "BHR",
+          "name": "Bahrain"
+        },
+        {
+          "id": "GGY",
+          "name": "Bailiwick of Guernsey"
+        },
+        {
+          "id": "BGD",
+          "name": "Bangladesh"
+        },
+        {
+          "id": "BRB",
+          "name": "Barbados"
+        },
+        {
+          "id": "BLR",
+          "name": "Belarus"
+        },
+        {
+          "id": "BLZ",
+          "name": "Belize"
+        },
+        {
+          "id": "BEN",
+          "name": "Benin"
+        },
+        {
+          "id": "BMU",
+          "name": "Bermuda"
+        },
+        {
+          "id": "BTN",
+          "name": "Bhutan"
+        },
+        {
+          "id": "BOL",
+          "name": "Bolivia"
+        },
+        {
+          "id": "BES",
+          "name": "Bonaire, Saba, Saint Eustatius"
+        },
+        {
+          "id": "BIH",
+          "name": "Bosnia and Herzegovina"
+        },
+        {
+          "id": "BWA",
+          "name": "Botswana"
+        },
+        {
+          "id": "BVT",
+          "name": "Bouvet Island"
+        },
+        {
+          "id": "BRA",
+          "name": "Brazil"
+        },
+        {
+          "id": "IOT",
+          "name": "British Indian Ocean Territory"
+        },
+        {
+          "id": "VGB",
+          "name": "British Virgin Islands"
+        },
+        {
+          "id": "BRN",
+          "name": "Brunei Darussalam"
+        },
+        {
+          "id": "BGR",
+          "name": "Bulgaria"
+        },
+        {
+          "id": "BFA",
+          "name": "Burkina Faso"
+        },
+        {
+          "id": "BDI",
+          "name": "Burundi"
+        },
+        {
+          "id": "CPV",
+          "name": "Cabo Verde"
+        },
+        {
+          "id": "KHM",
+          "name": "Cambodia"
+        },
+        {
+          "id": "CMR",
+          "name": "Cameroon"
+        },
+        {
+          "id": "CYM",
+          "name": "Cayman Islands"
+        },
+        {
+          "id": "CAF",
+          "name": "Central African Republic"
+        },
+        {
+          "id": "TCD",
+          "name": "Chad"
+        },
+        {
+          "id": "CHN",
+          "name": "China (People’s Republic of)"
+        },
+        {
+          "id": "CXR",
+          "name": "Christmas Island"
+        },
+        {
+          "id": "COM",
+          "name": "Comoros"
+        },
+        {
+          "id": "CCK",
+          "name": "Cocos (Keeling) Islands"
+        },
+        {
+          "id": "COG",
+          "name": "Congo"
+        },
+        {
+          "id": "COK",
+          "name": "Cook Islands"
+        },
+        {
+          "id": "CIV",
+          "name": "Côte d’Ivoire"
+        },
+        {
+          "id": "HRV",
+          "name": "Croatia"
+        },
+        {
+          "id": "CUB",
+          "name": "Cuba"
+        },
+        {
+          "id": "CUW",
+          "name": "Curaçao"
+        },
+        {
+          "id": "CYP",
+          "name": "Cyprus"
+        },
+        {
+          "id": "PRK",
+          "name": "Democratic People’s Republic of Korea"
+        },
+        {
+          "id": "COD",
+          "name": "Democratic Republic of the Congo"
+        },
+        {
+          "id": "DJI",
+          "name": "Djibouti"
+        },
+        {
+          "id": "DMA",
+          "name": "Dominica"
+        },
+        {
+          "id": "DOM",
+          "name": "Dominican Republic"
+        },
+        {
+          "id": "ECU",
+          "name": "Ecuador"
+        },
+        {
+          "id": "EGY",
+          "name": "Egypt"
+        },
+        {
+          "id": "SLV",
+          "name": "El Salvador"
+        },
+        {
+          "id": "GNQ",
+          "name": "Equatorial Guinea"
+        },
+        {
+          "id": "ERI",
+          "name": "Eritrea"
+        },
+        {
+          "id": "SWZ",
+          "name": "Eswatini"
+        },
+        {
+          "id": "ETH",
+          "name": "Ethiopia"
+        },
+        {
+          "id": "FLK",
+          "name": "Falkland Islands (Malvinas)"
+        },
+        {
+          "id": "FRO",
+          "name": "Faroe Islands"
+        },
+        {
+          "id": "FJI",
+          "name": "Fiji"
+        },
+        {
+          "id": "GUF",
+          "name": "French Guiana"
+        },
+        {
+          "id": "PYF",
+          "name": "French Polynesia"
+        },
+        {
+          "id": "ATF",
+          "name": "French Southern and Antarctic Lands"
+        },
+        {
+          "id": "GAB",
+          "name": "Gabon"
+        },
+        {
+          "id": "GMB",
+          "name": "Gambia"
+        },
+        {
+          "id": "GEO",
+          "name": "Georgia"
+        },
+        {
+          "id": "GHA",
+          "name": "Ghana"
+        },
+        {
+          "id": "GIB",
+          "name": "Gibraltar"
+        },
+        {
+          "id": "GRL",
+          "name": "Greenland"
+        },
+        {
+          "id": "GRD",
+          "name": "Grenada"
+        },
+        {
+          "id": "GLP",
+          "name": "Guadeloupe"
+        },
+        {
+          "id": "GUM",
+          "name": "Guam"
+        },
+        {
+          "id": "GTM",
+          "name": "Guatemala"
+        },
+        {
+          "id": "GIN",
+          "name": "Guinea"
+        },
+        {
+          "id": "GNB",
+          "name": "Guinea-Bissau"
+        },
+        {
+          "id": "GUY",
+          "name": "Guyana"
+        },
+        {
+          "id": "HTI",
+          "name": "Haiti"
+        },
+        {
+          "id": "HMD",
+          "name": "Heard Island and McDonald Islands"
+        },
+        {
+          "id": "VAT",
+          "name": "Holy See"
+        },
+        {
+          "id": "HND",
+          "name": "Honduras"
+        },
+        {
+          "id": "HKG",
+          "name": "Hong Kong (China)"
+        }
+      ],
+      "total_codes": 469,
+      "truncated": true
+    },
+    {
+      "id": "FREQ",
+      "position": 1,
+      "name": "FREQ",
+      "codes": [
+        {
+          "id": "A",
+          "name": "Annual"
+        },
+        {
+          "id": "A2",
+          "name": "Biennial"
+        },
+        {
+          "id": "A3",
+          "name": "Triennial"
+        },
+        {
+          "id": "A4",
+          "name": "Quadrennial"
+        },
+        {
+          "id": "A5",
+          "name": "Quinquennial"
+        },
+        {
+          "id": "A10",
+          "name": "Decennial"
+        },
+        {
+          "id": "A20",
+          "name": "Bidecennial"
+        },
+        {
+          "id": "A30",
+          "name": "Tridecennial"
+        },
+        {
+          "id": "A_3",
+          "name": "Three times a year"
+        },
+        {
+          "id": "S",
+          "name": "Half-yearly, semester"
+        },
+        {
+          "id": "Q",
+          "name": "Quarterly"
+        },
+        {
+          "id": "M",
+          "name": "Monthly"
+        },
+        {
+          "id": "M2",
+          "name": "Bimonthly"
+        },
+        {
+          "id": "M_2",
+          "name": "Semimonthly"
+        },
+        {
+          "id": "M_3",
+          "name": "Three times a month"
+        },
+        {
+          "id": "W",
+          "name": "Weekly"
+        },
+        {
+          "id": "W2",
+          "name": "Biweekly"
+        },
+        {
+          "id": "W3",
+          "name": "Triweekly"
+        },
+        {
+          "id": "W4",
+          "name": "Four-weekly"
+        },
+        {
+          "id": "W_2",
+          "name": "Semiweekly"
+        },
+        {
+          "id": "W_3",
+          "name": "Three times a week"
+        },
+        {
+          "id": "D",
+          "name": "Daily"
+        },
+        {
+          "id": "D_2",
+          "name": "Twice a day"
+        },
+        {
+          "id": "H",
+          "name": "Hourly"
+        },
+        {
+          "id": "H2",
+          "name": "Bihourly"
+        },
+        {
+          "id": "H3",
+          "name": "Trihourly"
+        },
+        {
+          "id": "B",
+          "name": "Daily – business week"
+        },
+        {
+          "id": "N",
+          "name": "Minutely"
+        },
+        {
+          "id": "I",
+          "name": "Irregular"
+        },
+        {
+          "id": "OA",
+          "name": "Occasional annual"
+        },
+        {
+          "id": "OM",
+          "name": "Occasional monthly"
+        },
+        {
+          "id": "_O",
+          "name": "Other"
+        },
+        {
+          "id": "_U",
+          "name": "Unspecified"
+        },
+        {
+          "id": "_Z",
+          "name": "Not applicable"
+        }
+      ],
+      "total_codes": 34,
+      "truncated": false
+    },
+    {
+      "id": "MEASURE",
+      "position": 2,
+      "name": "MEASURE",
+      "codes": [
+        {
+          "id": "CPI",
+          "name": "Consumer price index"
+        },
+        {
+          "id": "IT_W",
+          "name": "Item weights"
+        },
+        {
+          "id": "CPI_W",
+          "name": "CPI country weights"
+        }
+      ],
+      "total_codes": 3,
+      "truncated": false
+    },
+    {
+      "id": "UNIT_MEASURE",
+      "position": 3,
+      "name": "UNIT_MEASURE",
+      "codes": [
+        {
+          "id": "BBL_US",
+          "name": "Barrels"
+        },
+        {
+          "id": "C",
+          "name": "Degrees celsius"
+        },
+        {
+          "id": "CAL",
+          "name": "Calories"
+        },
+        {
+          "id": "CT",
+          "name": "Carats"
+        },
+        {
+          "id": "CM",
+          "name": "Centimetres"
+        },
+        {
+          "id": "D",
+          "name": "Days"
+        },
+        {
+          "id": "DD",
+          "name": "Degree days"
+        },
+        {
+          "id": "G",
+          "name": "Grammes"
+        },
+        {
+          "id": "GJ",
+          "name": "Hierarchy for CL_ACTIVITY_ISIC4"
+        },
+        {
+          "id": "GT",
+          "name": "Gross tonnage"
+        },
+        {
+          "id": "GW",
+          "name": "Gigawatts"
+        },
+        {
+          "id": "GWH",
+          "name": "Gigawatt hours"
+        },
+        {
+          "id": "H",
+          "name": "Hours"
+        },
+        {
+          "id": "HA",
+          "name": "Hectares"
+        },
+        {
+          "id": "HL",
+          "name": "Hectolitres"
+        },
+        {
+          "id": "KCAL",
+          "name": "Kilocalories"
+        },
+        {
+          "id": "KG",
+          "name": "Kilogramme"
+        },
+        {
+          "id": "KJ",
+          "name": "Kilojoules"
+        },
+        {
+          "id": "KL",
+          "name": "Kilolitres"
+        },
+        {
+          "id": "KM",
+          "name": "Kilometres"
+        },
+        {
+          "id": "KM2",
+          "name": "Square kilometres"
+        },
+        {
+          "id": "KW",
+          "name": "Kilowatts"
+        },
+        {
+          "id": "KWH",
+          "name": "Kilowatt hours"
+        },
+        {
+          "id": "L",
+          "name": "Litres"
+        },
+        {
+          "id": "LB",
+          "name": "Pounds"
+        },
+        {
+          "id": "M",
+          "name": "Metres"
+        },
+        {
+          "id": "M2",
+          "name": "Square metres"
+        },
+        {
+          "id": "M3",
+          "name": "Cubic metres"
+        },
+        {
+          "id": "MCG",
+          "name": "Microgrammes"
+        },
+        {
+          "id": "MG",
+          "name": "Milligrammes"
+        },
+        {
+          "id": "MH",
+          "name": "Months"
+        },
+        {
+          "id": "MM",
+          "name": "Millimetres"
+        },
+        {
+          "id": "MN",
+          "name": "Minutes"
+        },
+        {
+          "id": "MW",
+          "name": "Megawatts"
+        },
+        {
+          "id": "OZ",
+          "name": "Ounces"
+        },
+        {
+          "id": "S",
+          "name": "Seconds"
+        },
+        {
+          "id": "T",
+          "name": "Tonnes"
+        },
+        {
+          "id": "TJ",
+          "name": "Terajoules"
+        },
+        {
+          "id": "TWH",
+          "name": "Terawatt hours"
+        },
+        {
+          "id": "WK",
+          "name": "Weeks"
+        },
+        {
+          "id": "XGO",
+          "name": "(Gold fine) Troy ounces"
+        },
+        {
+          "id": "Y",
+          "name": "Years"
+        },
+        {
+          "id": "ANM",
+          "name": "Animals"
+        },
+        {
+          "id": "BR",
+          "name": "Births"
+        },
+        {
+          "id": "CH",
+          "name": "Children"
+        },
+        {
+          "id": "CL",
+          "name": "Classes"
+        },
+        {
+          "id": "CR",
+          "name": "Courts"
+        },
+        {
+          "id": "CS",
+          "name": "Cases"
+        },
+        {
+          "id": "DT",
+          "name": "Deaths"
+        },
+        {
+          "id": "DSC",
+          "name": "Discharges"
+        },
+        {
+          "id": "DW",
+          "name": "Dwellings"
+        },
+        {
+          "id": "ENT",
+          "name": "Enterprises"
+        },
+        {
+          "id": "ENT_EM",
+          "name": "Employer enterprises"
+        },
+        {
+          "id": "EST",
+          "name": "Establishments"
+        },
+        {
+          "id": "EXM",
+          "name": "Exams"
+        },
+        {
+          "id": "PRC",
+          "name": "Procedures"
+        },
+        {
+          "id": "FM",
+          "name": "Families"
+        },
+        {
+          "id": "INST_PL",
+          "name": "Policy instruments"
+        },
+        {
+          "id": "FTE",
+          "name": "Full time equivalent unit"
+        },
+        {
+          "id": "GRDS",
+          "name": "Grades"
+        },
+        {
+          "id": "HB",
+          "name": "Inhabitants"
+        },
+        {
+          "id": "HH",
+          "name": "Households"
+        },
+        {
+          "id": "HH_EQ",
+          "name": "Equivalised households"
+        },
+        {
+          "id": "IC",
+          "name": "Inpatient cases"
+        },
+        {
+          "id": "IJ",
+          "name": "Injuries"
+        },
+        {
+          "id": "INSP",
+          "name": "Inspectors"
+        },
+        {
+          "id": "INV",
+          "name": "Inventions"
+        },
+        {
+          "id": "INV_C",
+          "name": "Co-inventions"
+        },
+        {
+          "id": "INVS",
+          "name": "Investors"
+        },
+        {
+          "id": "IT",
+          "name": "Items"
+        },
+        {
+          "id": "LAU",
+          "name": "Local administrative units"
+        },
+        {
+          "id": "JB",
+          "name": "Jobs"
+        },
+        {
+          "id": "PAC",
+          "name": "Packages"
+        },
+        {
+          "id": "PAR",
+          "name": "Pairs"
+        },
+        {
+          "id": "DOZ",
+          "name": "Dozens"
+        },
+        {
+          "id": "PAS",
+          "name": "Passengers"
+        },
+        {
+          "id": "PATN",
+          "name": "Patents"
+        },
+        {
+          "id": "PATN_FM",
+          "name": "Sets of patents"
+        },
+        {
+          "id": "PAT",
+          "name": "Patients"
+        },
+        {
+          "id": "PBL_SC",
+          "name": "Scientific publications"
+        },
+        {
+          "id": "PR",
+          "name": "Permits"
+        },
+        {
+          "id": "PS",
+          "name": "Persons"
+        },
+        {
+          "id": "PL",
+          "name": "Policies"
+        },
+        {
+          "id": "RCP",
+          "name": "Recipients"
+        },
+        {
+          "id": "RG",
+          "name": "Registrations"
+        },
+        {
+          "id": "RO",
+          "name": "Rooms"
+        },
+        {
+          "id": "RW",
+          "name": "Registered workplaces"
+        },
+        {
+          "id": "SB",
+          "name": "Subscriptions"
+        },
+        {
+          "id": "SC",
+          "name": "Schools"
+        },
+        {
+          "id": "SPC",
+          "name": "Species"
+        },
+        {
+          "id": "SPC_FSH",
+          "name": "Fish species"
+        },
+        {
+          "id": "ST",
+          "name": "Students"
+        },
+        {
+          "id": "TEU",
+          "name": "Twenty-foot equivalent units"
+        },
+        {
+          "id": "UT",
+          "name": "Units"
+        },
+        {
+          "id": "VC",
+          "name": "Job vacancies"
+        },
+        {
+          "id": "VIS",
+          "name": "Visits"
+        },
+        {
+          "id": "VS",
+          "name": "Vessels"
+        },
+        {
+          "id": "AED",
+          "name": "United Arab Emirates dirham"
+        },
+        {
+          "id": "AFN",
+          "name": "Afghani"
+        },
+        {
+          "id": "ALL",
+          "name": "Lek"
+        },
+        {
+          "id": "AMD",
+          "name": "Armenian dram"
+        },
+        {
+          "id": "ANG",
+          "name": "Netherlands Antillian guilder"
+        },
+        {
+          "id": "AOA",
+          "name": "Kwanza"
+        },
+        {
+          "id": "ARS",
+          "name": "Argentine peso"
+        },
+        {
+          "id": "AUD",
+          "name": "Australian dollar"
+        },
+        {
+          "id": "AWG",
+          "name": "Aruban guilder"
+        },
+        {
+          "id": "AZN",
+          "name": "Azerbaijanian manat"
+        },
+        {
+          "id": "BAM",
+          "name": "Bosnia and Herzegovina convertible mark"
+        },
+        {
+          "id": "BBD",
+          "name": "Barbados dollar"
+        },
+        {
+          "id": "BDT",
+          "name": "Taka"
+        },
+        {
+          "id": "BGN",
+          "name": "Bulgarian lev"
+        },
+        {
+          "id": "BHD",
+          "name": "Bahraini dinar"
+        },
+        {
+          "id": "BIF",
+          "name": "Burundi franc"
+        },
+        {
+          "id": "BMD",
+          "name": "Bermudian dollar"
+        },
+        {
+          "id": "BND",
+          "name": "Brunei dollar"
+        },
+        {
+          "id": "BOB",
+          "name": "Boliviano"
+        },
+        {
+          "id": "BOV",
+          "name": "Mvdol"
+        },
+        {
+          "id": "BRL",
+          "name": "Brazilian real"
+        },
+        {
+          "id": "BSD",
+          "name": "Bahamian dollar"
+        },
+        {
+          "id": "BTN",
+          "name": "Ngultrum"
+        },
+        {
+          "id": "BWP",
+          "name": "Pula"
+        },
+        {
+          "id": "BYN",
+          "name": "Belarussian ruble"
+        },
+        {
+          "id": "BZD",
+          "name": "Belize dollar"
+        },
+        {
+          "id": "CAD",
+          "name": "Canadian dollar"
+        },
+        {
+          "id": "CDF",
+          "name": "Congolese franc"
+        },
+        {
+          "id": "CENT",
+          "name": "Euro cent"
+        },
+        {
+          "id": "CFA",
+          "name": "CFA franc"
+        },
+        {
+          "id": "CHE",
+          "name": "WIR euro"
+        },
+        {
+          "id": "CHF",
+          "name": "Swiss franc"
+        },
+        {
+          "id": "CHW",
+          "name": "WIR franc"
+        },
+        {
+          "id": "CLF",
+          "name": "Unidad de formento (UF)"
+        },
+        {
+          "id": "CLP",
+          "name": "Chilean peso"
+        },
+        {
+          "id": "CNY",
+          "name": "Chinese yuan renminbi"
+        },
+        {
+          "id": "COP",
+          "name": "Colombian peso"
+        },
+        {
+          "id": "CRC",
+          "name": "Costa Rican colon"
+        },
+        {
+          "id": "CUP",
+          "name": "Cuban peso"
+        },
+        {
+          "id": "CVE",
+          "name": "Cape Verde escudo"
+        },
+        {
+          "id": "CZK",
+          "name": "Czech koruna"
+        },
+        {
+          "id": "DJF",
+          "name": "Djibouti franc"
+        },
+        {
+          "id": "DKK",
+          "name": "Danish krone"
+        },
+        {
+          "id": "DOP",
+          "name": "Dominican peso"
+        },
+        {
+          "id": "DZD",
+          "name": "Algerian dinar"
+        },
+        {
+          "id": "EGP",
+          "name": "Egyptian pound"
+        },
+        {
+          "id": "ERN",
+          "name": "Nakfa"
+        },
+        {
+          "id": "ETB",
+          "name": "Ethiopian birr"
+        },
+        {
+          "id": "EUR",
+          "name": "Euro"
+        },
+        {
+          "id": "FJD",
+          "name": "Fiji dollar"
+        },
+        {
+          "id": "FKP",
+          "name": "Falkland Islands pound"
+        },
+        {
+          "id": "GBP",
+          "name": "Pound sterling"
+        },
+        {
+          "id": "GEL",
+          "name": "Lari"
+        },
+        {
+          "id": "GHS",
+          "name": "Ghana cedi"
+        },
+        {
+          "id": "GIP",
+          "name": "Gibraltar pound"
+        },
+        {
+          "id": "GMD",
+          "name": "Dalasi"
+        },
+        {
+          "id": "GNF",
+          "name": "Guinea franc"
+        },
+        {
+          "id": "GTQ",
+          "name": "Quetzal"
+        },
+        {
+          "id": "GYD",
+          "name": "Guyana dollar"
+        },
+        {
+          "id": "HKD",
+          "name": "Hong Kong dollar"
+        },
+        {
+          "id": "HNL",
+          "name": "Lempira"
+        },
+        {
+          "id": "HRK",
+          "name": "Croatian kuna"
+        },
+        {
+          "id": "HTG",
+          "name": "Gourde"
+        },
+        {
+          "id": "HUF",
+          "name": "Forint"
+        },
+        {
+          "id": "IDR",
+          "name": "Rupiah"
+        },
+        {
+          "id": "ILS",
+          "name": "New Israeli sheqel"
+        },
+        {
+          "id": "IMP",
+          "name": "Isle of Man pounds"
+        },
+        {
+          "id": "INR",
+          "name": "Indian rupee"
+        },
+        {
+          "id": "IQD",
+          "name": "Iraqi dinar"
+        },
+        {
+          "id": "IRR",
+          "name": "Iranian rial"
+        },
+        {
+          "id": "ISK",
+          "name": "Iceland krona"
+        },
+        {
+          "id": "JMD",
+          "name": "Jamaican dollar"
+        },
+        {
+          "id": "JOD",
+          "name": "Jordanian dinar"
+        },
+        {
+          "id": "JPY",
+          "name": "Yen"
+        },
+        {
+          "id": "KES",
+          "name": "Kenyan shilling"
+        },
+        {
+          "id": "KGS",
+          "name": "Som"
+        },
+        {
+          "id": "KHR",
+          "name": "Riel"
+        },
+        {
+          "id": "KMF",
+          "name": "Comoro franc"
+        },
+        {
+          "id": "KPW",
+          "name": "North Korean won"
+        },
+        {
+          "id": "KRW",
+          "name": "Won"
+        },
+        {
+          "id": "KWD",
+          "name": "Kuwaiti dinar"
+        },
+        {
+          "id": "KYD",
+          "name": "Cayman Islands dollar"
+        },
+        {
+          "id": "KZT",
+          "name": "Tenge"
+        },
+        {
+          "id": "LAK",
+          "name": "Kip"
+        },
+        {
+          "id": "LBP",
+          "name": "Lebanese pound"
+        },
+        {
+          "id": "LKR",
+          "name": "Sri Lanka rupee"
+        },
+        {
+          "id": "LRD",
+          "name": "Liberian dollar"
+        },
+        {
+          "id": "LSL",
+          "name": "Loti"
+        },
+        {
+          "id": "LYD",
+          "name": "Libyan dinar"
+        },
+        {
+          "id": "MAD",
+          "name": "Moroccan dirham"
+        },
+        {
+          "id": "MDL",
+          "name": "Moldovan leu"
+        },
+        {
+          "id": "MGA",
+          "name": "Malagasy ariary"
+        },
+        {
+          "id": "MKD",
+          "name": "Denar"
+        },
+        {
+          "id": "MMK",
+          "name": "Kyat"
+        },
+        {
+          "id": "MNT",
+          "name": "Tugrik"
+        },
+        {
+          "id": "MOP",
+          "name": "Pataca"
+        },
+        {
+          "id": "MRO",
+          "name": "Ouguiya"
+        },
+        {
+          "id": "MUR",
+          "name": "Mauritius rupee"
+        },
+        {
+          "id": "MVR",
+          "name": "Rufiyaa"
+        },
+        {
+          "id": "MWK",
+          "name": "Malawian kwacha"
+        },
+        {
+          "id": "MXN",
+          "name": "Mexican peso"
+        },
+        {
+          "id": "MXV",
+          "name": "Mexican unidad de inversion (UDI)"
+        },
+        {
+          "id": "MYR",
+          "name": "Malaysian ringgit"
+        }
+      ],
+      "total_codes": 785,
+      "truncated": true
+    }
+  ],
+  "primary_measure": "OBS_VALUE",
+  "key_template": "{REF_AREA}.{FREQ}.{MEASURE}.{UNIT_MEASURE}",
+  "common_queries": [
+    {
+      "label": "Latest value",
+      "key": "all",
+      "params": {
+        "lastNObservations": 1
+      }
+    },
+    {
+      "label": "Last 12 observations",
+      "key": "all",
+      "params": {
+        "lastNObservations": 12
+      }
+    }
+  ],
+  "etag": null,
+  "fetched_at": "2026-07-19T12:44:10+00:00",
+  "schema_version": 1
+}
