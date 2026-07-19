@@ -1,0 +1,881 @@
+{
+  "agency": "ABS",
+  "id": "CPI",
+  "version": "2.0.0",
+  "category": "other",
+  "is_final": true,
+  "names": {
+    "en": "Consumer Price Index (CPI)",
+    "fr": "Consumer Price Index (CPI)",
+    "nl": "Consumer Price Index (CPI)",
+    "de": "Consumer Price Index (CPI)"
+  },
+  "frequencies_available": [
+    "H",
+    "D",
+    "N",
+    "B",
+    "W",
+    "S",
+    "A",
+    "M",
+    "Q"
+  ],
+  "default_frequency": "D",
+  "time_coverage": {
+    "start": null,
+    "end": null
+  },
+  "dimensions": [
+    {
+      "id": "MEASURE",
+      "position": 0,
+      "name": "MEASURE",
+      "codes": [
+        {
+          "id": "1",
+          "name": "Index numbers"
+        },
+        {
+          "id": "2",
+          "name": "Percentage change from previous period"
+        },
+        {
+          "id": "3",
+          "name": "Percentage change from previous year"
+        },
+        {
+          "id": "4",
+          "name": "Contribution to CPI index number"
+        },
+        {
+          "id": "5",
+          "name": "Change in contribution to CPI index number"
+        },
+        {
+          "id": "6",
+          "name": "Contribution to percentage points change from previous period"
+        },
+        {
+          "id": "7",
+          "name": "Contribution to Annual percentage points change"
+        }
+      ],
+      "total_codes": 7,
+      "truncated": false
+    },
+    {
+      "id": "INDEX",
+      "position": 1,
+      "name": "INDEX",
+      "codes": [
+        {
+          "id": "10001",
+          "name": "All groups CPI"
+        },
+        {
+          "id": "20001",
+          "name": "Food and non-alcoholic beverages"
+        },
+        {
+          "id": "30002",
+          "name": "Bread and cereal products"
+        },
+        {
+          "id": "40005",
+          "name": "Bread"
+        },
+        {
+          "id": "40006",
+          "name": "Cakes and biscuits"
+        },
+        {
+          "id": "40007",
+          "name": "Breakfast cereals"
+        },
+        {
+          "id": "40008",
+          "name": "Other cereal products"
+        },
+        {
+          "id": "30003",
+          "name": "Meat and seafoods"
+        },
+        {
+          "id": "40009",
+          "name": "Beef and veal"
+        },
+        {
+          "id": "131178",
+          "name": "Pork"
+        },
+        {
+          "id": "40010",
+          "name": "Lamb and goat"
+        },
+        {
+          "id": "40012",
+          "name": "Poultry"
+        },
+        {
+          "id": "40014",
+          "name": "Other meats"
+        },
+        {
+          "id": "40015",
+          "name": "Fish and other seafood"
+        },
+        {
+          "id": "30001",
+          "name": "Dairy and related products"
+        },
+        {
+          "id": "40001",
+          "name": "Milk"
+        },
+        {
+          "id": "40002",
+          "name": "Cheese"
+        },
+        {
+          "id": "40004",
+          "name": "Ice cream and other dairy products"
+        },
+        {
+          "id": "114120",
+          "name": "Fruit and vegetables"
+        },
+        {
+          "id": "114121",
+          "name": "Fruit"
+        },
+        {
+          "id": "114122",
+          "name": "Vegetables"
+        },
+        {
+          "id": "131179",
+          "name": "Food products n.e.c."
+        },
+        {
+          "id": "40027",
+          "name": "Eggs"
+        },
+        {
+          "id": "40029",
+          "name": "Jams, honey and spreads"
+        },
+        {
+          "id": "97549",
+          "name": "Food additives and condiments"
+        },
+        {
+          "id": "97550",
+          "name": "Oils and fats"
+        },
+        {
+          "id": "115501",
+          "name": "Snacks and confectionery"
+        },
+        {
+          "id": "40034",
+          "name": "Other food products n.e.c."
+        },
+        {
+          "id": "131180",
+          "name": "Non-alcoholic beverages"
+        },
+        {
+          "id": "40030",
+          "name": "Coffee, tea and cocoa"
+        },
+        {
+          "id": "115520",
+          "name": "Waters, soft drinks and juices"
+        },
+        {
+          "id": "30007",
+          "name": "Meals out and take away foods"
+        },
+        {
+          "id": "40025",
+          "name": "Restaurant meals"
+        },
+        {
+          "id": "40026",
+          "name": "Take away and fast foods"
+        },
+        {
+          "id": "20006",
+          "name": "Alcohol and tobacco"
+        },
+        {
+          "id": "30026",
+          "name": "Alcoholic beverages"
+        },
+        {
+          "id": "40089",
+          "name": "Spirits"
+        },
+        {
+          "id": "40088",
+          "name": "Wine"
+        },
+        {
+          "id": "40087",
+          "name": "Beer"
+        },
+        {
+          "id": "30027",
+          "name": "Tobacco"
+        },
+        {
+          "id": "40090",
+          "name": "Tobacco"
+        },
+        {
+          "id": "20002",
+          "name": "Clothing and footwear"
+        },
+        {
+          "id": "131181",
+          "name": "Garments"
+        },
+        {
+          "id": "97551",
+          "name": "Garments for men"
+        },
+        {
+          "id": "97554",
+          "name": "Garments for women"
+        },
+        {
+          "id": "97555",
+          "name": "Garments for infants and children"
+        },
+        {
+          "id": "30012",
+          "name": "Footwear"
+        },
+        {
+          "id": "40045",
+          "name": "Footwear for men"
+        },
+        {
+          "id": "40046",
+          "name": "Footwear for women"
+        },
+        {
+          "id": "40047",
+          "name": "Footwear for infants and children"
+        },
+        {
+          "id": "97556",
+          "name": "Accessories and clothing services"
+        },
+        {
+          "id": "97557",
+          "name": "Accessories"
+        },
+        {
+          "id": "40048",
+          "name": "Cleaning, repair and hire of clothing and footwear"
+        },
+        {
+          "id": "20003",
+          "name": "Housing"
+        },
+        {
+          "id": "115522",
+          "name": "Rents"
+        },
+        {
+          "id": "30014",
+          "name": "Rents"
+        },
+        {
+          "id": "131186",
+          "name": "New dwelling purchase by owner-occupiers"
+        },
+        {
+          "id": "97559",
+          "name": "New dwelling purchase by owner-occupiers"
+        },
+        {
+          "id": "131187",
+          "name": "Other housing"
+        },
+        {
+          "id": "40053",
+          "name": "Maintenance and repair of the dwelling"
+        },
+        {
+          "id": "97560",
+          "name": "Property rates and charges"
+        },
+        {
+          "id": "30016",
+          "name": "Utilities"
+        },
+        {
+          "id": "97558",
+          "name": "Water and sewerage"
+        },
+        {
+          "id": "40055",
+          "name": "Electricity"
+        },
+        {
+          "id": "115524",
+          "name": "Gas and other household fuels"
+        },
+        {
+          "id": "20004",
+          "name": "Furnishings, household equipment and services"
+        },
+        {
+          "id": "131184",
+          "name": "Furniture and furnishings"
+        },
+        {
+          "id": "40058",
+          "name": "Furniture"
+        },
+        {
+          "id": "131185",
+          "name": "Carpets and other floor coverings"
+        },
+        {
+          "id": "131182",
+          "name": "Household textiles"
+        },
+        {
+          "id": "131183",
+          "name": "Household textiles"
+        },
+        {
+          "id": "97561",
+          "name": "Household appliances, utensils and tools"
+        },
+        {
+          "id": "40060",
+          "name": "Major household appliances"
+        },
+        {
+          "id": "115484",
+          "name": "Small electric household appliances"
+        },
+        {
+          "id": "115485",
+          "name": "Glassware, tableware and household utensils"
+        },
+        {
+          "id": "40066",
+          "name": "Tools and equipment for house and garden"
+        },
+        {
+          "id": "97563",
+          "name": "Non-durable household products"
+        },
+        {
+          "id": "40067",
+          "name": "Cleaning and maintenance products"
+        },
+        {
+          "id": "40095",
+          "name": "Personal care products"
+        },
+        {
+          "id": "97564",
+          "name": "Other non-durable household products"
+        },
+        {
+          "id": "97565",
+          "name": "Domestic and household services"
+        },
+        {
+          "id": "115498",
+          "name": "Child care"
+        },
+        {
+          "id": "40096",
+          "name": "Hairdressing and personal grooming services"
+        },
+        {
+          "id": "115500",
+          "name": "Other household services"
+        },
+        {
+          "id": "115486",
+          "name": "Health"
+        },
+        {
+          "id": "131188",
+          "name": "Medical products, appliances and equipment"
+        },
+        {
+          "id": "40094",
+          "name": "Pharmaceutical products"
+        },
+        {
+          "id": "40092",
+          "name": "Therapeutic appliances and equipment"
+        },
+        {
+          "id": "131189",
+          "name": "Medical, dental and hospital services"
+        },
+        {
+          "id": "40091",
+          "name": "Medical and hospital services"
+        },
+        {
+          "id": "40093",
+          "name": "Dental services"
+        },
+        {
+          "id": "20005",
+          "name": "Transport"
+        },
+        {
+          "id": "30024",
+          "name": "Private motoring"
+        },
+        {
+          "id": "40080",
+          "name": "Motor vehicles"
+        },
+        {
+          "id": "40084",
+          "name": "Spare parts and accessories for motor vehicles"
+        },
+        {
+          "id": "40081",
+          "name": "Automotive fuel"
+        },
+        {
+          "id": "40085",
+          "name": "Maintenance and repair of motor vehicles"
+        },
+        {
+          "id": "40083",
+          "name": "Other services in respect of motor vehicles"
+        },
+        {
+          "id": "30025",
+          "name": "Urban transport fares"
+        },
+        {
+          "id": "40086",
+          "name": "Urban transport fares"
+        },
+        {
+          "id": "115488",
+          "name": "Communication"
+        },
+        {
+          "id": "30022",
+          "name": "Communication"
+        },
+        {
+          "id": "40077",
+          "name": "Postal services"
+        },
+        {
+          "id": "40078",
+          "name": "Telecommunication equipment and services"
+        },
+        {
+          "id": "115489",
+          "name": "Recreation and culture"
+        },
+        {
+          "id": "131193",
+          "name": "Audio, visual and computing equipment and services"
+        },
+        {
+          "id": "40098",
+          "name": "Audio, visual and computing equipment"
+        },
+        {
+          "id": "131190",
+          "name": "Audio, visual and computing media and services"
+        },
+        {
+          "id": "131191",
+          "name": "Newspapers, books and stationery"
+        },
+        {
+          "id": "97567",
+          "name": "Books"
+        },
+        {
+          "id": "131192",
+          "name": "Newspapers, magazines and stationery"
+        },
+        {
+          "id": "30033",
+          "name": "Holiday travel and accommodation"
+        },
+        {
+          "id": "40101",
+          "name": "Domestic holiday travel and accommodation"
+        },
+        {
+          "id": "40102",
+          "name": "International holiday travel and accommodation"
+        },
+        {
+          "id": "115492",
+          "name": "Other recreation, sport and culture"
+        },
+        {
+          "id": "97571",
+          "name": "Equipment for sports, camping and open-air recreation"
+        },
+        {
+          "id": "97572",
+          "name": "Games, toys and hobbies"
+        },
+        {
+          "id": "40073",
+          "name": "Pets and related products"
+        },
+        {
+          "id": "40072",
+          "name": "Veterinary and other services for pets"
+        },
+        {
+          "id": "97573",
+          "name": "Sports participation"
+        },
+        {
+          "id": "97574",
+          "name": "Other recreational, sporting and cultural services"
+        },
+        {
+          "id": "115493",
+          "name": "Education"
+        },
+        {
+          "id": "40106",
+          "name": "Education"
+        },
+        {
+          "id": "115495",
+          "name": "Preschool and primary education"
+        },
+        {
+          "id": "115496",
+          "name": "Secondary education"
+        },
+        {
+          "id": "115497",
+          "name": "Tertiary education"
+        },
+        {
+          "id": "126670",
+          "name": "Insurance and financial services"
+        },
+        {
+          "id": "115528",
+          "name": "Insurance"
+        },
+        {
+          "id": "115529",
+          "name": "Insurance"
+        },
+        {
+          "id": "131195",
+          "name": "Financial services"
+        },
+        {
+          "id": "131194",
+          "name": "Deposit and loan facilities (direct charges)"
+        },
+        {
+          "id": "1144",
+          "name": "Other financial services"
+        },
+        {
+          "id": "115901",
+          "name": "All groups CPI excluding"
+        },
+        {
+          "id": "115902",
+          "name": "All groups CPI excluding Food and non-alcoholic beverages"
+        },
+        {
+          "id": "115922",
+          "name": "All groups CPI excluding Alcohol and tobacco"
+        },
+        {
+          "id": "115941",
+          "name": "All groups CPI excluding Clothing and footwear"
+        },
+        {
+          "id": "115961",
+          "name": "All groups CPI excluding Housing"
+        },
+        {
+          "id": "117101",
+          "name": "All groups CPI excluding Furnishings, household equipment and services"
+        },
+        {
+          "id": "117104",
+          "name": "All groups CPI excluding Health"
+        },
+        {
+          "id": "117107",
+          "name": "All groups CPI excluding Transport"
+        },
+        {
+          "id": "117121",
+          "name": "All groups CPI excluding Communication"
+        },
+        {
+          "id": "117124",
+          "name": "All groups CPI excluding Recreation and culture"
+        },
+        {
+          "id": "117127",
+          "name": "All groups CPI excluding Education"
+        },
+        {
+          "id": "128058",
+          "name": "All groups CPI excluding Insurance and financial services"
+        },
+        {
+          "id": "128061",
+          "name": "All groups CPI excluding Housing and Insurance and financial services"
+        },
+        {
+          "id": "117144",
+          "name": "All groups CPI excluding Medical and hospital services"
+        },
+        {
+          "id": "131197",
+          "name": "All groups CPI excluding food and energy"
+        },
+        {
+          "id": "104122",
+          "name": "All groups CPI excluding 'volatile items'"
+        },
+        {
+          "id": "104100",
+          "name": "Goods and services series"
+        },
+        {
+          "id": "104101",
+          "name": "All groups, goods component"
+        },
+        {
+          "id": "104102",
+          "name": "Market goods and services excluding 'volatile items' - Goods"
+        },
+        {
+          "id": "104104",
+          "name": "All groups, services component"
+        },
+        {
+          "id": "104105",
+          "name": "Market goods and services excluding 'volatile items' - Services"
+        },
+        {
+          "id": "104120",
+          "name": "Market goods and services excluding 'volatile items' - Total"
+        },
+        {
+          "id": "132300",
+          "name": "Non-discretionary and discretionary series"
+        },
+        {
+          "id": "132305",
+          "name": "Non-Discretionary"
+        },
+        {
+          "id": "132304",
+          "name": "Discretionary"
+        },
+        {
+          "id": "132306",
+          "name": "Discretionary excluding tobacco"
+        },
+        {
+          "id": "999900",
+          "name": "Underlying trend series"
+        },
+        {
+          "id": "999901",
+          "name": "All groups CPI, seasonally adjusted"
+        },
+        {
+          "id": "999902",
+          "name": "Trimmed Mean"
+        },
+        {
+          "id": "999903",
+          "name": "Weighted Median"
+        },
+        {
+          "id": "999904",
+          "name": "All groups CPI excluding 'volatile items' and holiday travel"
+        },
+        {
+          "id": "102674",
+          "name": "International trade exposure series"
+        },
+        {
+          "id": "102675",
+          "name": "Tradables"
+        },
+        {
+          "id": "102676",
+          "name": "Non-tradables"
+        }
+      ],
+      "total_codes": 166,
+      "truncated": false
+    },
+    {
+      "id": "TSEST",
+      "position": 2,
+      "name": "TSEST",
+      "codes": [
+        {
+          "id": "10",
+          "name": "Original"
+        },
+        {
+          "id": "20",
+          "name": "Seasonally Adjusted"
+        },
+        {
+          "id": "30",
+          "name": "Trend"
+        },
+        {
+          "id": "40",
+          "name": "Sensitivity Upper"
+        },
+        {
+          "id": "50",
+          "name": "Sensitivity Lower"
+        }
+      ],
+      "total_codes": 5,
+      "truncated": false
+    },
+    {
+      "id": "REGION",
+      "position": 3,
+      "name": "REGION",
+      "codes": [
+        {
+          "id": "50",
+          "name": "Australia"
+        },
+        {
+          "id": "1",
+          "name": "Sydney"
+        },
+        {
+          "id": "2",
+          "name": "Melbourne"
+        },
+        {
+          "id": "3",
+          "name": "Brisbane"
+        },
+        {
+          "id": "4",
+          "name": "Adelaide"
+        },
+        {
+          "id": "5",
+          "name": "Perth"
+        },
+        {
+          "id": "6",
+          "name": "Hobart"
+        },
+        {
+          "id": "7",
+          "name": "Darwin"
+        },
+        {
+          "id": "8",
+          "name": "Canberra"
+        }
+      ],
+      "total_codes": 9,
+      "truncated": false
+    },
+    {
+      "id": "FREQ",
+      "position": 4,
+      "name": "FREQ",
+      "codes": [
+        {
+          "id": "H",
+          "name": "Hourly"
+        },
+        {
+          "id": "D",
+          "name": "Daily"
+        },
+        {
+          "id": "N",
+          "name": "Minutely"
+        },
+        {
+          "id": "B",
+          "name": "Daily or businessweek"
+        },
+        {
+          "id": "W",
+          "name": "Weekly"
+        },
+        {
+          "id": "S",
+          "name": "Half-yearly, semester"
+        },
+        {
+          "id": "A",
+          "name": "Annual"
+        },
+        {
+          "id": "M",
+          "name": "Monthly"
+        },
+        {
+          "id": "Q",
+          "name": "Quarterly"
+        }
+      ],
+      "total_codes": 9,
+      "truncated": false
+    }
+  ],
+  "primary_measure": "OBS_VALUE",
+  "key_template": "{MEASURE}.{INDEX}.{TSEST}.{REGION}.{FREQ}",
+  "common_queries": [
+    {
+      "label": "Latest value",
+      "key": "all",
+      "params": {
+        "lastNObservations": 1
+      }
+    },
+    {
+      "label": "Last 12 observations",
+      "key": "all",
+      "params": {
+        "lastNObservations": 12
+      }
+    }
+  ],
+  "etag": null,
+  "fetched_at": "2026-07-19T12:41:47+00:00",
+  "schema_version": 1
+}
