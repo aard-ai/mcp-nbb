@@ -1,0 +1,2043 @@
+{
+  "agency": "TNSO",
+  "id": "DF_01DI_IND_AGING",
+  "version": "1.0",
+  "category": "other",
+  "is_final": true,
+  "names": {
+    "en": "Aging Index dataflow",
+    "fr": "Aging Index dataflow",
+    "nl": "Aging Index dataflow",
+    "de": "Aging Index dataflow"
+  },
+  "frequencies_available": [
+    "A",
+    "A10",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "A7",
+    "A8",
+    "A9",
+    "B",
+    "CY",
+    "D",
+    "FY",
+    "H",
+    "M",
+    "M10",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M8",
+    "M9",
+    "N",
+    "Q",
+    "R",
+    "S",
+    "W",
+    "_Z",
+    "_U",
+    "_O"
+  ],
+  "default_frequency": "D",
+  "time_coverage": {
+    "start": null,
+    "end": null
+  },
+  "dimensions": [
+    {
+      "id": "POP_IND",
+      "position": 0,
+      "name": "POP_IND",
+      "codes": [
+        {
+          "id": "DEM_IND01",
+          "name": "Sex ratio at birth (male births per 100 female births)"
+        },
+        {
+          "id": "DEM_IND02",
+          "name": "Sex ratio from census"
+        },
+        {
+          "id": "DEM_IND03",
+          "name": "Population growth rate from census"
+        },
+        {
+          "id": "DEM_IND04",
+          "name": "Age dependency ratio (% of working-age population)"
+        },
+        {
+          "id": "DEM_IND05",
+          "name": "Age dependency ratio, young (% of working-age population)"
+        },
+        {
+          "id": "DEM_IND06",
+          "name": "Age dependency ratio, old (% of working-age population)"
+        },
+        {
+          "id": "DEM_IND07",
+          "name": "Life expectancy at birth"
+        },
+        {
+          "id": "DEM_IND08",
+          "name": "Median age of population from census"
+        },
+        {
+          "id": "DEM_IND09",
+          "name": "Crude birth rate from survey (per 1000 population)"
+        },
+        {
+          "id": "DEM_IND10",
+          "name": "Crude death rate from survey (per 1000 population)"
+        },
+        {
+          "id": "DEM_IND11",
+          "name": "Infant mortality rate"
+        },
+        {
+          "id": "DEM_IND12",
+          "name": "Under-five mortality rate"
+        },
+        {
+          "id": "DEM_IND13",
+          "name": "Children ever born for ever-married women aged 15-49"
+        },
+        {
+          "id": "DEM_IND14",
+          "name": "Total fertility rate from survey"
+        },
+        {
+          "id": "DEM_IND15",
+          "name": "Number of births"
+        },
+        {
+          "id": "DEM_IND16",
+          "name": "Number of deaths"
+        },
+        {
+          "id": "DEM_IND17",
+          "name": "Number of moves in"
+        },
+        {
+          "id": "DEM_IND18",
+          "name": "Number of moves out"
+        },
+        {
+          "id": "DEM_IND19",
+          "name": "Registration to move in"
+        },
+        {
+          "id": "DEM_IND20",
+          "name": "Registration moves out"
+        },
+        {
+          "id": "DEM_IND21",
+          "name": "Number of live births"
+        },
+        {
+          "id": "DEM_IND22",
+          "name": "Number of immigrants"
+        },
+        {
+          "id": "DEM_IND23",
+          "name": "Number of non-migrants"
+        },
+        {
+          "id": "DEM_IND24",
+          "name": "Population from registration"
+        },
+        {
+          "id": "DEM_IND25",
+          "name": "Percentage of population from registration"
+        },
+        {
+          "id": "DEM_IND26",
+          "name": "The rate of population growth from registration"
+        },
+        {
+          "id": "DEM_IND27",
+          "name": "Sex ratio of the population from registration"
+        },
+        {
+          "id": "DEM_IND28",
+          "name": "The number of houses from the registration"
+        },
+        {
+          "id": "DEM_IND29",
+          "name": "The amount of space by geography"
+        },
+        {
+          "id": "DEM_IND30",
+          "name": "Population density"
+        },
+        {
+          "id": "DEM_IND31",
+          "name": "Population projections"
+        },
+        {
+          "id": "DEM_IND32",
+          "name": "Average life expectancy of the population"
+        },
+        {
+          "id": "DEM_IND33",
+          "name": "Mid-year population"
+        },
+        {
+          "id": "DEM_IND34",
+          "name": "Number of marriage registrations"
+        },
+        {
+          "id": "DEM_IND35",
+          "name": "Number of divorce registrations"
+        },
+        {
+          "id": "DEM_IND36",
+          "name": "Number of birth certificate registrations"
+        },
+        {
+          "id": "DEM_IND37",
+          "name": "The number of registrations for adoption"
+        },
+        {
+          "id": "DEM_IND38",
+          "name": "Number of family status registrations"
+        },
+        {
+          "id": "DEM_IND39",
+          "name": "Number of people with disabilities who have a disability card"
+        },
+        {
+          "id": "DEM_IND40",
+          "name": "Population"
+        },
+        {
+          "id": "DEM_IND41",
+          "name": "Percentage of the population"
+        },
+        {
+          "id": "DEM_IND42",
+          "name": "Number of elderly population"
+        },
+        {
+          "id": "DEM_IND43",
+          "name": "Percentage of the elderly population"
+        },
+        {
+          "id": "DEM_IND44",
+          "name": "The rate of the population is aging"
+        },
+        {
+          "id": "DEM_IND45",
+          "name": "The rate of change of the house from the register"
+        },
+        {
+          "id": "DEM_IND46",
+          "name": "Percentage of the population aged 6 years and over who can read and write"
+        },
+        {
+          "id": "DEM_IND47",
+          "name": "Average number of children"
+        },
+        {
+          "id": "DEM_IND48",
+          "name": "Central house"
+        },
+        {
+          "id": "DEM_IND49",
+          "name": "Not thai nationality"
+        },
+        {
+          "id": "DEM_IND50",
+          "name": "During move"
+        },
+        {
+          "id": "DEM_IND51",
+          "name": "Aging index"
+        },
+        {
+          "id": "DEM_IND52",
+          "name": "Literacy of Elderly"
+        },
+        {
+          "id": "DEM_IND53",
+          "name": "Education Attainment of elderly"
+        },
+        {
+          "id": "DEM_IND54",
+          "name": "The number of registrations for cancel adoption"
+        },
+        {
+          "id": "DEM_IND55",
+          "name": "Number of people with disabilities by category of disability"
+        },
+        {
+          "id": "DEM_IND56",
+          "name": "The rate of births"
+        },
+        {
+          "id": "DEM_IND57",
+          "name": "The rate of deaths"
+        },
+        {
+          "id": "DEM_IND58",
+          "name": "Population from Projection"
+        },
+        {
+          "id": "DEM_IND59",
+          "name": "Population from Projection Non-Thai whose names are not in household registration"
+        },
+        {
+          "id": "DEM_IND60",
+          "name": "Total Population from Projection"
+        },
+        {
+          "id": "DEM_IND61",
+          "name": "The number of registrations of the status of the wife"
+        },
+        {
+          "id": "DEM_IND62",
+          "name": "Total Registration"
+        },
+        {
+          "id": "DEM_IND63",
+          "name": "Latent population"
+        },
+        {
+          "id": "DEM_IND64",
+          "name": "Nocturnal population"
+        },
+        {
+          "id": "DEM_IND65",
+          "name": "Daytime latent population"
+        },
+        {
+          "id": "DEM_IND66",
+          "name": "Daytime latent population that comes to work"
+        },
+        {
+          "id": "DEM_IND67",
+          "name": "The number of daytime latent population who come to study"
+        },
+        {
+          "id": "DEM_IND68",
+          "name": "Percentage of latent population"
+        },
+        {
+          "id": "DEM_IND69",
+          "name": "Percentage of nocturnal latent population"
+        },
+        {
+          "id": "DEM_IND70",
+          "name": "Percentage of daytime latent population"
+        },
+        {
+          "id": "DEM_IND71",
+          "name": "Percentage of daytime latent population coming to work"
+        },
+        {
+          "id": "DEM_IND72",
+          "name": "Percentage of daytime latent population attending school"
+        },
+        {
+          "id": "DEM_IND73",
+          "name": "The number of latent populations who are employed aged 15 years and over"
+        },
+        {
+          "id": "DEM_IND74",
+          "name": "The number of latent nocturnal population who are employed aged 15 years and over"
+        },
+        {
+          "id": "DEM_IND75",
+          "name": "Daytime latent population that comes to work with a job of 15 years or more"
+        },
+        {
+          "id": "DEM_IND76",
+          "name": "Not Literacy of Elderly"
+        },
+        {
+          "id": "DEM_IND77",
+          "name": "Unknown Literacy of Elderly"
+        },
+        {
+          "id": "DEM_IND78",
+          "name": "Proportion of household heads who are elderly"
+        },
+        {
+          "id": "DEM_IND79",
+          "name": "Elderly dependency ratio"
+        },
+        {
+          "id": "DEM_IND80",
+          "name": "Number of households from the Population and Housing Census"
+        },
+        {
+          "id": "DEM_IND81",
+          "name": "Number of households surveyed on the use of information technology"
+        },
+        {
+          "id": "DEM_IND82",
+          "name": "Number of households with an elderly household head"
+        },
+        {
+          "id": "DEM_IND83",
+          "name": "Population numbers from the labor force survey"
+        },
+        {
+          "id": "DEM_IND84",
+          "name": "Working age population from the labor force survey"
+        },
+        {
+          "id": "DEM_IND85",
+          "name": "Working age population from the survey of the elderly population"
+        },
+        {
+          "id": "DEM_IND86",
+          "name": "Number of Family Status Records"
+        },
+        {
+          "id": "DEM_IND87",
+          "name": "Number of registered population in rural areas"
+        },
+        {
+          "id": "DEM_IND88",
+          "name": "Number of registrations of surnames"
+        },
+        {
+          "id": "DEM_IND89",
+          "name": "Number of registrations of first and middle names"
+        },
+        {
+          "id": "DEM_IND90",
+          "name": "Number of registrations of joint use of surnames"
+        },
+        {
+          "id": "DEM_IND91",
+          "name": "Number of surname change registrations"
+        },
+        {
+          "id": "DEM_IND92",
+          "name": "Number of registrations of permission to jointly use surnames"
+        },
+        {
+          "id": "DEM_IND93",
+          "name": "Number of registrations of certificates authorizing others to use surnames"
+        },
+        {
+          "id": "DEM_IND94",
+          "name": "Number of housing developments by the National Housing Authority"
+        },
+        {
+          "id": "DEM_IND95",
+          "name": "Number of Thai nationals from registration"
+        },
+        {
+          "id": "DEM_IND96",
+          "name": "Percentage of married women aged 15-49 who have been physically or emotionally abused"
+        },
+        {
+          "id": "DEM_IND97",
+          "name": "The number of marriage registrations between Thai nationals and foreigners"
+        },
+        {
+          "id": "DEM_IND98",
+          "name": "Population Projections (Low Fertility Assumption)"
+        },
+        {
+          "id": "DEM_IND99",
+          "name": "Population Projections (Medium Fertility Assumption)"
+        },
+        {
+          "id": "DEM_IND100",
+          "name": "Population Projections (High Fertility Assumption)"
+        },
+        {
+          "id": "DEM_IND101",
+          "name": "Aging Index"
+        },
+        {
+          "id": "DEM_IND102",
+          "name": "Number of Infant Deaths"
+        },
+        {
+          "id": "DEM_IND103",
+          "name": "Number of Maternal Deaths"
+        }
+      ],
+      "total_codes": 103,
+      "truncated": false
+    },
+    {
+      "id": "SEX",
+      "position": 1,
+      "name": "SEX",
+      "codes": [
+        {
+          "id": "M",
+          "name": "Male"
+        },
+        {
+          "id": "F",
+          "name": "Female"
+        },
+        {
+          "id": "_Z",
+          "name": "Not applicable"
+        },
+        {
+          "id": "_U",
+          "name": "Unknown"
+        },
+        {
+          "id": "_T",
+          "name": "Total"
+        },
+        {
+          "id": "_O",
+          "name": "Others"
+        }
+      ],
+      "total_codes": 6,
+      "truncated": false
+    },
+    {
+      "id": "AREA",
+      "position": 2,
+      "name": "AREA",
+      "codes": [
+        {
+          "id": "TH",
+          "name": "Thailand"
+        },
+        {
+          "id": "TH1",
+          "name": "Bangkok"
+        },
+        {
+          "id": "TH101",
+          "name": "Bangkok and its suburbs (suburbs including Samut Prakan, Pathum Thani, Nonthaburi, Nakhon Pathom)"
+        },
+        {
+          "id": "TH102",
+          "name": "Bangkok and its suburbs"
+        },
+        {
+          "id": "TH103",
+          "name": "Bangkok and three provinces (Nonthaburi, Pathum Thani, Samut Prakan)"
+        },
+        {
+          "id": "TH104",
+          "name": "Metropolitan Area"
+        },
+        {
+          "id": "TH2",
+          "name": "Central region"
+        },
+        {
+          "id": "TH2_1",
+          "name": "Upper Central Region"
+        },
+        {
+          "id": "TH2_2",
+          "name": "Lower Central Region 1"
+        },
+        {
+          "id": "TH2_3",
+          "name": "Lower Central Region 2"
+        },
+        {
+          "id": "TH2X1",
+          "name": "Central region (excluding Bangkok)"
+        },
+        {
+          "id": "TH2X67",
+          "name": "Central region (excluding eastern and western parts)"
+        },
+        {
+          "id": "TH2X8",
+          "name": "Central region (excluding Bangkok and the surrounding provinces) including Ayutthaya, Ang Thong, Lopburi, Sing Buri, Chai Nat, and Saraburi"
+        },
+        {
+          "id": "TH2X9",
+          "name": "Central region (excluding Bangkok, Nonthaburi, Pathum Thani, and Samut Prakan)"
+        },
+        {
+          "id": "TH3",
+          "name": "Northern region"
+        },
+        {
+          "id": "TH3_1",
+          "name": "Upper Northern Region 1"
+        },
+        {
+          "id": "TH3_2",
+          "name": "Upper Northern Region 2"
+        },
+        {
+          "id": "TH3_3",
+          "name": "Lower Northern Region 1"
+        },
+        {
+          "id": "TH3_4",
+          "name": "Lower Northern Region 2"
+        },
+        {
+          "id": "TH4",
+          "name": "Northeastern region"
+        },
+        {
+          "id": "TH4_1",
+          "name": "Central Northeastern Region"
+        },
+        {
+          "id": "TH4_2",
+          "name": "Upper Northeastern Region 1"
+        },
+        {
+          "id": "TH4_3",
+          "name": "Upper Northeastern Region 2"
+        },
+        {
+          "id": "TH4_4",
+          "name": "Lower Northeastern Region 1"
+        },
+        {
+          "id": "TH4_5",
+          "name": "Lower Northeastern Region 2"
+        },
+        {
+          "id": "TH5",
+          "name": "Southern region"
+        },
+        {
+          "id": "TH5_1",
+          "name": "Southern Border Region"
+        },
+        {
+          "id": "TH5_2",
+          "name": "Southern Andaman Coast Region"
+        },
+        {
+          "id": "TH5_3",
+          "name": "Southern Gulf Coast Region"
+        },
+        {
+          "id": "TH5_6",
+          "name": "Southern region (eastern coast)"
+        },
+        {
+          "id": "TH5_7",
+          "name": "Southern region (western coast)"
+        },
+        {
+          "id": "TH6",
+          "name": "Eastern region"
+        },
+        {
+          "id": "TH6_1",
+          "name": "Eastern Region 1"
+        },
+        {
+          "id": "TH6_2",
+          "name": "Eastern Region 2"
+        },
+        {
+          "id": "TH6_3",
+          "name": "Eastern Economic Corridor"
+        },
+        {
+          "id": "TH7",
+          "name": "Western region"
+        },
+        {
+          "id": "TH8",
+          "name": "Thailand (excluding Bangkok)"
+        },
+        {
+          "id": "_O",
+          "name": "Others"
+        },
+        {
+          "id": "_T",
+          "name": "Total"
+        },
+        {
+          "id": "_U",
+          "name": "Unknown"
+        },
+        {
+          "id": "_Z",
+          "name": "Not applicable"
+        },
+        {
+          "id": "TH2X6",
+          "name": "Central and Eastern region"
+        }
+      ],
+      "total_codes": 42,
+      "truncated": false
+    },
+    {
+      "id": "CWT",
+      "position": 3,
+      "name": "CWT",
+      "codes": [
+        {
+          "id": "10",
+          "name": "Krung Thep Maha Nakhon (Bangkok)"
+        },
+        {
+          "id": "11",
+          "name": "Samut Prakan"
+        },
+        {
+          "id": "12",
+          "name": "Nonthaburi"
+        },
+        {
+          "id": "13",
+          "name": "Pathum Thani"
+        },
+        {
+          "id": "14",
+          "name": "Phra Nakhon Si Ayutthaya"
+        },
+        {
+          "id": "15",
+          "name": "Ang Thong"
+        },
+        {
+          "id": "16",
+          "name": "Lop Buri"
+        },
+        {
+          "id": "17",
+          "name": "Sing Buri"
+        },
+        {
+          "id": "18",
+          "name": "Chai Nat"
+        },
+        {
+          "id": "19",
+          "name": "Saraburi"
+        },
+        {
+          "id": "20",
+          "name": "Chon Buri"
+        },
+        {
+          "id": "21",
+          "name": "Rayong"
+        },
+        {
+          "id": "22",
+          "name": "Chanthaburi"
+        },
+        {
+          "id": "23",
+          "name": "Trat"
+        },
+        {
+          "id": "24",
+          "name": "Chachoengsao"
+        },
+        {
+          "id": "25",
+          "name": "Prachin Buri"
+        },
+        {
+          "id": "26",
+          "name": "Nakhon Nayok"
+        },
+        {
+          "id": "27",
+          "name": "Sa Kaeo"
+        },
+        {
+          "id": "30",
+          "name": "Nakhon Ratchasima"
+        },
+        {
+          "id": "31",
+          "name": "Buri Ram"
+        },
+        {
+          "id": "32",
+          "name": "Surin"
+        },
+        {
+          "id": "33",
+          "name": "Si Sa Ket"
+        },
+        {
+          "id": "34",
+          "name": "Ubon Ratchathani"
+        },
+        {
+          "id": "35",
+          "name": "Yasothon"
+        },
+        {
+          "id": "36",
+          "name": "Chaiyaphum"
+        },
+        {
+          "id": "37",
+          "name": "Amnat Charoen"
+        },
+        {
+          "id": "38",
+          "name": "Bueng Kan"
+        },
+        {
+          "id": "39",
+          "name": "Nong Bua Lam Phu"
+        },
+        {
+          "id": "40",
+          "name": "Khon Kaen"
+        },
+        {
+          "id": "41",
+          "name": "Udon Thani"
+        },
+        {
+          "id": "42",
+          "name": "Loei"
+        },
+        {
+          "id": "43",
+          "name": "Nong Khai"
+        },
+        {
+          "id": "44",
+          "name": "Maha Sarakham"
+        },
+        {
+          "id": "45",
+          "name": "Roi Et"
+        },
+        {
+          "id": "46",
+          "name": "Kalasin"
+        },
+        {
+          "id": "47",
+          "name": "Sakon Nakhon"
+        },
+        {
+          "id": "48",
+          "name": "Nakhon Phanom"
+        },
+        {
+          "id": "49",
+          "name": "Mukdahan"
+        },
+        {
+          "id": "50",
+          "name": "Chiang Mai"
+        },
+        {
+          "id": "51",
+          "name": "Lamphun"
+        },
+        {
+          "id": "52",
+          "name": "Lampang"
+        },
+        {
+          "id": "53",
+          "name": "Uttaradit"
+        },
+        {
+          "id": "54",
+          "name": "Phrae"
+        },
+        {
+          "id": "55",
+          "name": "Nan"
+        },
+        {
+          "id": "56",
+          "name": "Phayao"
+        },
+        {
+          "id": "57",
+          "name": "Chiang Rai"
+        },
+        {
+          "id": "58",
+          "name": "Mae Hong Son"
+        },
+        {
+          "id": "60",
+          "name": "Nakhon Sawan"
+        },
+        {
+          "id": "61",
+          "name": "Uthai Thani"
+        },
+        {
+          "id": "62",
+          "name": "Kamphaeng Phet"
+        },
+        {
+          "id": "63",
+          "name": "Tak"
+        },
+        {
+          "id": "64",
+          "name": "Sukhothai"
+        },
+        {
+          "id": "65",
+          "name": "Phitsanulok"
+        },
+        {
+          "id": "66",
+          "name": "Phichit"
+        },
+        {
+          "id": "67",
+          "name": "Phetchabun"
+        },
+        {
+          "id": "70",
+          "name": "Ratchaburi"
+        },
+        {
+          "id": "71",
+          "name": "Kanchanaburi"
+        },
+        {
+          "id": "72",
+          "name": "Suphan Buri"
+        },
+        {
+          "id": "73",
+          "name": "Nakhon Pathom"
+        },
+        {
+          "id": "74",
+          "name": "Samut Sakhon"
+        },
+        {
+          "id": "75",
+          "name": "Samut Songkhram"
+        },
+        {
+          "id": "76",
+          "name": "Phetchaburi"
+        },
+        {
+          "id": "77",
+          "name": "Prachuap Khiri Khan"
+        },
+        {
+          "id": "80",
+          "name": "Nakhon Si Thammarat"
+        },
+        {
+          "id": "81",
+          "name": "Krabi"
+        },
+        {
+          "id": "82",
+          "name": "Phangnga"
+        },
+        {
+          "id": "83",
+          "name": "Phuket"
+        },
+        {
+          "id": "84",
+          "name": "Surat Thani"
+        },
+        {
+          "id": "85",
+          "name": "Ranong"
+        },
+        {
+          "id": "86",
+          "name": "Chumphon"
+        },
+        {
+          "id": "90",
+          "name": "Songkhla"
+        },
+        {
+          "id": "91",
+          "name": "Satun"
+        },
+        {
+          "id": "92",
+          "name": "Trang"
+        },
+        {
+          "id": "93",
+          "name": "Phatthalung"
+        },
+        {
+          "id": "94",
+          "name": "Pattani"
+        },
+        {
+          "id": "95",
+          "name": "Yala"
+        },
+        {
+          "id": "96",
+          "name": "Narathiwat"
+        },
+        {
+          "id": "_O",
+          "name": "Others"
+        },
+        {
+          "id": "_T",
+          "name": "Total"
+        },
+        {
+          "id": "_U",
+          "name": "Unknown"
+        },
+        {
+          "id": "_Z",
+          "name": "Not applicable"
+        }
+      ],
+      "total_codes": 81,
+      "truncated": false
+    },
+    {
+      "id": "UNIT_MUL",
+      "position": 4,
+      "name": "UNIT_MUL",
+      "codes": [
+        {
+          "id": "0",
+          "name": "Units"
+        },
+        {
+          "id": "1",
+          "name": "Tens"
+        },
+        {
+          "id": "11",
+          "name": "Hundred billion"
+        },
+        {
+          "id": "12",
+          "name": "Trillions"
+        },
+        {
+          "id": "15",
+          "name": "Quadrillions"
+        },
+        {
+          "id": "2",
+          "name": "Hundreds"
+        },
+        {
+          "id": "3",
+          "name": "Thousands"
+        },
+        {
+          "id": "4",
+          "name": "Tens of thousands"
+        },
+        {
+          "id": "5",
+          "name": "Hundreds of thousands"
+        },
+        {
+          "id": "6",
+          "name": "Millions"
+        },
+        {
+          "id": "9",
+          "name": "Billions"
+        }
+      ],
+      "total_codes": 11,
+      "truncated": false
+    },
+    {
+      "id": "UNIT",
+      "position": 5,
+      "name": "UNIT",
+      "codes": [
+        {
+          "id": "100000LB",
+          "name": "Per 100000 live births"
+        },
+        {
+          "id": "100000POP",
+          "name": "Per 100000 population"
+        },
+        {
+          "id": "1000HAB",
+          "name": "Per 1000 inhabitants"
+        },
+        {
+          "id": "1000HH",
+          "name": "Per 1000 households"
+        },
+        {
+          "id": "1000LB",
+          "name": "Per 1000 live births"
+        },
+        {
+          "id": "1000POP",
+          "name": "Per 1000 population"
+        },
+        {
+          "id": "1000THB_TOE",
+          "name": "Thousands bath per tons of oil equivalent"
+        },
+        {
+          "id": "1000Ton",
+          "name": "1000 Tons"
+        },
+        {
+          "id": "TU",
+          "name": "Teu"
+        },
+        {
+          "id": "100HH",
+          "name": "Per 100 households"
+        },
+        {
+          "id": "100LB",
+          "name": "Per 100 live births"
+        },
+        {
+          "id": "100POP",
+          "name": "Per 100 population"
+        },
+        {
+          "id": "1MED_POP",
+          "name": "Proportion of one Medical Personal per population"
+        },
+        {
+          "id": "AC",
+          "name": "account"
+        },
+        {
+          "id": "APL",
+          "name": "Airplane"
+        },
+        {
+          "id": "BBL",
+          "name": "Barrel"
+        },
+        {
+          "id": "BBL_D",
+          "name": "Barrel per day"
+        },
+        {
+          "id": "BED",
+          "name": "Bed"
+        },
+        {
+          "id": "BLADE",
+          "name": "Blade"
+        },
+        {
+          "id": "BOOK",
+          "name": "Book"
+        },
+        {
+          "id": "BUB",
+          "name": "Bub"
+        },
+        {
+          "id": "BW",
+          "name": "Births per woman"
+        },
+        {
+          "id": "CAG",
+          "name": "Cage"
+        },
+        {
+          "id": "CAGE",
+          "name": "Cage"
+        },
+        {
+          "id": "CAR",
+          "name": "Cars"
+        },
+        {
+          "id": "CARCASS",
+          "name": "Carcass"
+        },
+        {
+          "id": "CASE",
+          "name": "Case"
+        },
+        {
+          "id": "CEN_LB",
+          "name": "Cents/Lb"
+        },
+        {
+          "id": "CHU",
+          "name": "Chunk"
+        },
+        {
+          "id": "CLAS",
+          "name": "Degrees Celsius"
+        },
+        {
+          "id": "CON_USD",
+          "name": "Constant USD"
+        },
+        {
+          "id": "CUR_LCU",
+          "name": "Local currency"
+        },
+        {
+          "id": "CYLINDER",
+          "name": "Cylinder"
+        },
+        {
+          "id": "C_SE",
+          "name": "Case"
+        },
+        {
+          "id": "DBA",
+          "name": "Decibel A"
+        },
+        {
+          "id": "DIT",
+          "name": "Ditch"
+        },
+        {
+          "id": "DM",
+          "name": "Domain"
+        },
+        {
+          "id": "DY",
+          "name": "Day"
+        },
+        {
+          "id": "ENTR",
+          "name": "Enterprises"
+        },
+        {
+          "id": "ESTB",
+          "name": "Establishments"
+        },
+        {
+          "id": "FARM",
+          "name": "FARM"
+        },
+        {
+          "id": "FLIGHT",
+          "name": "Flights"
+        },
+        {
+          "id": "GB",
+          "name": "Gbps"
+        },
+        {
+          "id": "GR",
+          "name": "Gram"
+        },
+        {
+          "id": "GWH",
+          "name": "Gigawatt-hours"
+        },
+        {
+          "id": "G_LT",
+          "name": "Micrograms per liter"
+        },
+        {
+          "id": "G_M3",
+          "name": "Micrograms per cubic meter"
+        },
+        {
+          "id": "HANDLE",
+          "name": "Handle"
+        },
+        {
+          "id": "HED",
+          "name": "Heads"
+        },
+        {
+          "id": "HH",
+          "name": "Households"
+        },
+        {
+          "id": "HPA",
+          "name": "Millibar"
+        },
+        {
+          "id": "HR",
+          "name": "Hours"
+        },
+        {
+          "id": "HR_Y",
+          "name": "hours per year"
+        },
+        {
+          "id": "INX",
+          "name": "Index"
+        },
+        {
+          "id": "IP",
+          "name": "IP"
+        },
+        {
+          "id": "ISU",
+          "name": "Issue"
+        },
+        {
+          "id": "ITEM",
+          "name": "Item"
+        },
+        {
+          "id": "ITM",
+          "name": "Items"
+        },
+        {
+          "id": "JB",
+          "name": "Jobs"
+        },
+        {
+          "id": "KG",
+          "name": "Kilograms"
+        },
+        {
+          "id": "KG_RAI",
+          "name": "Kilogram per rai"
+        },
+        {
+          "id": "KM",
+          "name": "Kilometers"
+        },
+        {
+          "id": "KM2",
+          "name": "Square kilometers"
+        },
+        {
+          "id": "KTBB",
+          "name": "Kilo ton of oil equivalent per million baht"
+        },
+        {
+          "id": "KTOE",
+          "name": "Kilo ton of oil equivalent"
+        },
+        {
+          "id": "KT_BB",
+          "name": "Kilo ton per billion baht"
+        },
+        {
+          "id": "KW",
+          "name": "Kilo Wạtt̒"
+        },
+        {
+          "id": "KWH",
+          "name": "Kilowattt-hours"
+        },
+        {
+          "id": "LB",
+          "name": "Live births"
+        },
+        {
+          "id": "LINE",
+          "name": "Line (road)"
+        },
+        {
+          "id": "LT",
+          "name": "Litres"
+        },
+        {
+          "id": "LT_PS_DY",
+          "name": "Liters per person per day"
+        },
+        {
+          "id": "M",
+          "name": "Meters"
+        },
+        {
+          "id": "M2",
+          "name": "Square meters"
+        },
+        {
+          "id": "M3",
+          "name": "Cubic Meter"
+        },
+        {
+          "id": "M3_DY",
+          "name": "Cubic meter per day"
+        },
+        {
+          "id": "M3_THB",
+          "name": "Baht per cubic meter"
+        },
+        {
+          "id": "MC",
+          "name": "Machine"
+        },
+        {
+          "id": "MG_L",
+          "name": "Milligrams per liter"
+        },
+        {
+          "id": "MIN",
+          "name": "in minutes"
+        },
+        {
+          "id": "MK",
+          "name": "Buddhist monk, Novice"
+        },
+        {
+          "id": "MLT_D",
+          "name": "Million litres per day"
+        },
+        {
+          "id": "MM",
+          "name": "Millimeter"
+        },
+        {
+          "id": "MMSCFD",
+          "name": "Million standard cubic feet per day"
+        },
+        {
+          "id": "MT",
+          "name": "Metric Tons"
+        },
+        {
+          "id": "MW",
+          "name": "Million tonnes"
+        },
+        {
+          "id": "MYR_KG",
+          "name": "Ringgit/Kilogram"
+        },
+        {
+          "id": "M_100F",
+          "name": "Male per 100 Female"
+        },
+        {
+          "id": "NOT_SPEC",
+          "name": "not specified"
+        },
+        {
+          "id": "NR",
+          "name": "Number"
+        },
+        {
+          "id": "NR_PH",
+          "name": "Number Phone"
+        },
+        {
+          "id": "PH_NR",
+          "name": "Phone Number"
+        },
+        {
+          "id": "NR_Y",
+          "name": "number per year"
+        },
+        {
+          "id": "PA",
+          "name": "Percent per annum"
+        },
+        {
+          "id": "PARCEL",
+          "name": "Parcel"
+        },
+        {
+          "id": "PCF",
+          "name": "Paddy cum fish"
+        },
+        {
+          "id": "PIECE",
+          "name": "Piece"
+        },
+        {
+          "id": "PON",
+          "name": "Pond"
+        },
+        {
+          "id": "PS",
+          "name": "Persons"
+        },
+        {
+          "id": "PS_1000W",
+          "name": "per 1000 women"
+        },
+        {
+          "id": "PS_HH",
+          "name": "Person per household"
+        },
+        {
+          "id": "PS_KM2",
+          "name": "person per square kilometers"
+        },
+        {
+          "id": "PS_Y",
+          "name": "Person per year"
+        },
+        {
+          "id": "PT",
+          "name": "Percent"
+        },
+        {
+          "id": "PT_ADLT",
+          "name": "% of adults"
+        },
+        {
+          "id": "PT_CLM",
+          "name": "% of claim"
+        },
+        {
+          "id": "PT_ESTT",
+          "name": "% of estate"
+        },
+        {
+          "id": "PT_GDP",
+          "name": "Percent to GDP"
+        },
+        {
+          "id": "PT_INC_PS",
+          "name": "% of income per capita"
+        },
+        {
+          "id": "PT_PPTY_VAL",
+          "name": "% of property value"
+        },
+        {
+          "id": "PT_PRFT",
+          "name": "% of profit"
+        },
+        {
+          "id": "PT_WRH_VAL",
+          "name": "% of Warehouse value"
+        },
+        {
+          "id": "PW",
+          "name": "Percent of Working-age population"
+        },
+        {
+          "id": "RAI",
+          "name": "Rai"
+        },
+        {
+          "id": "RAI_HH",
+          "name": "Rai per households"
+        },
+        {
+          "id": "RATE",
+          "name": "Baht / 1 Unit of Foreign Currency"
+        },
+        {
+          "id": "RD",
+          "name": "Round"
+        },
+        {
+          "id": "RM",
+          "name": "Room"
+        },
+        {
+          "id": "RNK",
+          "name": "Rank"
+        },
+        {
+          "id": "RO",
+          "name": "Ratio"
+        },
+        {
+          "id": "RO_100000PS",
+          "name": "Ratio per 100000 persons"
+        },
+        {
+          "id": "RO_1000PS",
+          "name": "Ratio per 1000 persons"
+        },
+        {
+          "id": "RT",
+          "name": "Route"
+        },
+        {
+          "id": "SCF",
+          "name": "Standard cubic feet"
+        },
+        {
+          "id": "SET",
+          "name": "Set"
+        },
+        {
+          "id": "SHOT",
+          "name": "Shot"
+        },
+        {
+          "id": "SHP",
+          "name": "Ship/Boat/Others"
+        },
+        {
+          "id": "SITE",
+          "name": "Site"
+        },
+        {
+          "id": "STR",
+          "name": "Stream"
+        },
+        {
+          "id": "TAB",
+          "name": "Tablet"
+        },
+        {
+          "id": "TC_PUB",
+          "name": "Times cited per publication"
+        },
+        {
+          "id": "THB",
+          "name": "Thai Baht"
+        },
+        {
+          "id": "THB_60KG",
+          "name": "Baht/60 Kilogram"
+        },
+        {
+          "id": "THB_BBL",
+          "name": "Baht per barrel"
+        },
+        {
+          "id": "THB_BTU",
+          "name": "Baht per million british thermal unit"
+        },
+        {
+          "id": "THB_D",
+          "name": "Baht per day"
+        },
+        {
+          "id": "THB_HH",
+          "name": "Baht per household"
+        },
+        {
+          "id": "THB_KB",
+          "name": "Baht/Kbps"
+        },
+        {
+          "id": "THB_KG",
+          "name": "Baht per kilogram"
+        },
+        {
+          "id": "THB_M",
+          "name": "Baht per month"
+        },
+        {
+          "id": "THB_MB",
+          "name": "Baht/Mbps"
+        },
+        {
+          "id": "THB_N",
+          "name": "Baht per minute"
+        },
+        {
+          "id": "THB_PS_D",
+          "name": "Baht per person per day"
+        },
+        {
+          "id": "THB_PS_HH",
+          "name": "Baht per person per household"
+        },
+        {
+          "id": "THB_PS_M",
+          "name": "Baht per person per month"
+        },
+        {
+          "id": "TN",
+          "name": "Tonnes"
+        },
+        {
+          "id": "TOE",
+          "name": "Tonnes of oil equivalent"
+        },
+        {
+          "id": "TOE_PS",
+          "name": "Ton of oil equivalent per person"
+        },
+        {
+          "id": "TS",
+          "name": "Times"
+        },
+        {
+          "id": "T_DY",
+          "name": "Tons per day"
+        },
+        {
+          "id": "UNIT",
+          "name": "Unit"
+        },
+        {
+          "id": "USC",
+          "name": "cents on the dollar"
+        },
+        {
+          "id": "USC_KHW",
+          "name": "US cents per kWh"
+        },
+        {
+          "id": "USD",
+          "name": "US dollar"
+        },
+        {
+          "id": "USD_CTN_DEF",
+          "name": "US$ per container deflated"
+        },
+        {
+          "id": "USD_D",
+          "name": "US dollar per day"
+        },
+        {
+          "id": "USD_OZ",
+          "name": "US dollar/Troy oz"
+        },
+        {
+          "id": "USD_PS_DY",
+          "name": "US dollar per person per day"
+        },
+        {
+          "id": "USD_STUD",
+          "name": "US dollar/Stud"
+        },
+        {
+          "id": "USD_THB",
+          "name": "US dollar per baht"
+        },
+        {
+          "id": "WAH",
+          "name": "Wah"
+        },
+        {
+          "id": "WK",
+          "name": "weeks"
+        },
+        {
+          "id": "W_CAPITA",
+          "name": "Watts per capita"
+        },
+        {
+          "id": "YR",
+          "name": "Year"
+        },
+        {
+          "id": "BRA",
+          "name": "Branch"
+        },
+        {
+          "id": "COOP",
+          "name": "Co-ops"
+        },
+        {
+          "id": "COOS",
+          "name": "Co-ops (Site)"
+        },
+        {
+          "id": "CWT",
+          "name": "Province"
+        },
+        {
+          "id": "AMP",
+          "name": "Amphoe"
+        },
+        {
+          "id": "AMP_S",
+          "name": "King Amphoe"
+        },
+        {
+          "id": "TAM",
+          "name": "Tambon"
+        },
+        {
+          "id": "VILLAGE",
+          "name": "Village"
+        },
+        {
+          "id": "BOTTLE",
+          "name": "Bottle"
+        },
+        {
+          "id": "PLANT",
+          "name": "Plant"
+        },
+        {
+          "id": "BOX",
+          "name": "Box"
+        },
+        {
+          "id": "COUNTY",
+          "name": "County"
+        },
+        {
+          "id": "DISTRICT",
+          "name": "District"
+        },
+        {
+          "id": "POTHOLE",
+          "name": "Pothole"
+        },
+        {
+          "id": "PROJ",
+          "name": "Project"
+        },
+        {
+          "id": "PAIR",
+          "name": "Pair"
+        },
+        {
+          "id": "TIMES",
+          "name": "Times"
+        },
+        {
+          "id": "D_MUN",
+          "name": "District/Municipality"
+        },
+        {
+          "id": "V_COM",
+          "name": "village/community"
+        },
+        {
+          "id": "TICKETS",
+          "name": "Tickets"
+        },
+        {
+          "id": "EGG",
+          "name": "Egg"
+        },
+        {
+          "id": "KARAT",
+          "name": "Karat"
+        },
+        {
+          "id": "TAPE",
+          "name": "Tape"
+        },
+        {
+          "id": "TUBE",
+          "name": "Tube"
+        },
+        {
+          "id": "DISPLAY",
+          "name": "Display"
+        },
+        {
+          "id": "BAG",
+          "name": "Suit-case/Bag"
+        },
+        {
+          "id": "CLOCK",
+          "name": "Watch/Clock"
+        },
+        {
+          "id": "PAG",
+          "name": "Page"
+        },
+        {
+          "id": "CYC",
+          "name": "Cycle"
+        },
+        {
+          "id": "POR",
+          "name": "Port"
+        },
+        {
+          "id": "GROUP",
+          "name": "Group"
+        },
+        {
+          "id": "TON_KMS",
+          "name": "Ton / Kilometers"
+        },
+        {
+          "id": "CT",
+          "name": "Chapter"
+        },
+        {
+          "id": "ORG",
+          "name": "Organization"
+        },
+        {
+          "id": "SCORE",
+          "name": "Score"
+        },
+        {
+          "id": "THB_100EGG",
+          "name": "Baht per 100 egg"
+        }
+      ],
+      "total_codes": 256,
+      "truncated": true
+    },
+    {
+      "id": "FREQ",
+      "position": 6,
+      "name": "FREQ",
+      "codes": [
+        {
+          "id": "A",
+          "name": "Annual"
+        },
+        {
+          "id": "A10",
+          "name": "Every ten years"
+        },
+        {
+          "id": "A2",
+          "name": "Every two years"
+        },
+        {
+          "id": "A3",
+          "name": "Every three years"
+        },
+        {
+          "id": "A4",
+          "name": "Every four years"
+        },
+        {
+          "id": "A5",
+          "name": "Every five years"
+        },
+        {
+          "id": "A6",
+          "name": "Every six years"
+        },
+        {
+          "id": "A7",
+          "name": "Every seven years"
+        },
+        {
+          "id": "A8",
+          "name": "Every eight years"
+        },
+        {
+          "id": "A9",
+          "name": "Every nine years"
+        },
+        {
+          "id": "B",
+          "name": "Daily-business week"
+        },
+        {
+          "id": "CY",
+          "name": "Crop year"
+        },
+        {
+          "id": "D",
+          "name": "Daily"
+        },
+        {
+          "id": "FY",
+          "name": "Fiscal year"
+        },
+        {
+          "id": "H",
+          "name": "Hourly"
+        },
+        {
+          "id": "M",
+          "name": "Monthly"
+        },
+        {
+          "id": "M10",
+          "name": "Every ten months"
+        },
+        {
+          "id": "M2",
+          "name": "Every two months"
+        },
+        {
+          "id": "M3",
+          "name": "Every three months"
+        },
+        {
+          "id": "M4",
+          "name": "Every four months"
+        },
+        {
+          "id": "M5",
+          "name": "Every five months"
+        },
+        {
+          "id": "M6",
+          "name": "Every six months"
+        },
+        {
+          "id": "M7",
+          "name": "Every seven months"
+        },
+        {
+          "id": "M8",
+          "name": "Every eight months"
+        },
+        {
+          "id": "M9",
+          "name": "Every nine months"
+        },
+        {
+          "id": "N",
+          "name": "Minutely"
+        },
+        {
+          "id": "Q",
+          "name": "Quarterly"
+        },
+        {
+          "id": "R",
+          "name": "Realtime"
+        },
+        {
+          "id": "S",
+          "name": "Half-yearly, semestrial"
+        },
+        {
+          "id": "W",
+          "name": "Weekly"
+        },
+        {
+          "id": "_Z",
+          "name": "Not applicable"
+        },
+        {
+          "id": "_U",
+          "name": "Unknown"
+        },
+        {
+          "id": "_O",
+          "name": "Others"
+        }
+      ],
+      "total_codes": 33,
+      "truncated": false
+    }
+  ],
+  "primary_measure": "OBS_VALUE",
+  "key_template": "{POP_IND}.{SEX}.{AREA}.{CWT}.{UNIT_MUL}.{UNIT}.{FREQ}",
+  "common_queries": [
+    {
+      "label": "Latest value",
+      "key": "all",
+      "params": {
+        "lastNObservations": 1
+      }
+    },
+    {
+      "label": "Last 12 observations",
+      "key": "all",
+      "params": {
+        "lastNObservations": 12
+      }
+    }
+  ],
+  "etag": null,
+  "fetched_at": "2026-07-19T12:41:39+00:00",
+  "schema_version": 1
+}

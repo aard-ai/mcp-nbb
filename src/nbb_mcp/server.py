@@ -103,7 +103,7 @@ async def nbb_search(
 )
 async def nbb_describe(
     dataflow_id: str,
-    agency: str = "BE2",
+    agency: str = "TNSO",
     language: str = "en",
     include_codes: bool = True,
     force_refresh: bool = False,
@@ -127,7 +127,7 @@ async def nbb_describe(
 )
 async def nbb_query(
     dataflow_id: str,
-    agency: str = "BE2",
+    agency: str = "TNSO",
     version: str | None = None,
     key: str | None = None,
     filters: dict[str, Any] | None = None,

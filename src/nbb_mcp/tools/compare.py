@@ -108,7 +108,7 @@ async def run(
                 f"series[{i}] is missing 'dataflow_id'",
                 code="MISSING_DATAFLOW_ID",
             )
-        agency = spec.get("agency") or "BE2"
+        agency = spec.get("agency") or "TNSO"
         flow_id = spec["dataflow_id"]
         label = spec.get("label") or f"{agency}/{flow_id}"
         entry = svc.catalog.get(agency, flow_id)
