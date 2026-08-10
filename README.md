@@ -1,3 +1,11 @@
+> [!WARNING]
+> **Research fork — not for data access.**
+>
+> `aard-ai/mcp-nbb` is a research clone of [`lacausecrypto/mcp-nbb`](https://github.com/lacausecrypto/mcp-nbb), kept for studying how
+> MCP servers behave when retargeted at other statistical agencies' SDMX endpoints. It is
+> not maintained, is not published to any package registry, and **must not be used as an
+> MCP server for data access**. For a working server, use the upstream project.
+
 # mcp-nbb
 
 <!-- mcp-name: io.github.lacausecrypto/mcp-nbb -->
